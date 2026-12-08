@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!--
-  Paws to Bed : politique de confidentialité, 7 langues (en, fr, es, de, it, pt-BR, ja). Date d'effet : 2026-11-24 (mon03 : Firebase Remote Config, section 2 ; avant, 2026-11-23 pour le défi du jour envoyé à un ami, 2026-11-13 pour Google Play Jeux, section 7).
+  Paws to Bed : politique de confidentialité, 7 langues (en, fr, es, de, it, pt-BR, ja). Date d'effet : 2026-12-08 (carte 170, fr145 : Unity Ads enchérit par la médiation d'AdMob, section 5 de chaque langue, et la première pub au niveau 10, plus 35 ; avant, 2026-11-24 pour mon03 : Firebase Remote Config, section 2 ; avant, 2026-11-23 pour le défi du jour envoyé à un ami, 2026-11-13 pour Google Play Jeux, section 7).
   Reprise de celle d'Acorn Crew (sa page, sa forme, son script de langue) ; vraie pour le build du test fermé, celui qui
   porte Firebase, la pub et l'achat No Ads (docs/PLAY-CONSOLE.md). Une page statique : ni police, ni script, ni image
   venus d'ailleurs ; aucun traceur. Le petit script en bas choisit la langue (?lang=xx, sinon #xx, sinon la langue du
@@ -17,18 +17,30 @@
     identifiant publicitaire ni Android ID : Assets/Plugins/Android/PawsMesure.androidlib/AndroidManifest.xml.
   - Où changer d'avis : Réglages (bouton en bas à gauche, dès le niveau 4) → « Partager les stats » (docs/ANALYTICS.md §2, §5).
     Les libellés des autres langues suivent la carte des 7 langues : à relire quand elle est dans main.
-  - Pubs : BRIEF (zéro pub avant le niveau 35, jamais après un échec, au plus une toutes les 3 minutes), No Ads 1,99 €.
+  - Pubs : BRIEF (zéro pub avant le niveau 10 (Balance.InterstitialFromLevel), jamais après un échec, au plus une toutes les 3 minutes), No Ads 1,99 €.
   - Google Play Jeux (section 7, mission fr23) : docs/PLAY-JEUX.md ; données du SDK lues le 2026-11-12 sur
     https://developer.android.com/games/pgs/data-collection (identité de joueur, analyse, diagnostic, HTTPS).
   - Le défi du jour envoyé à un ami (fr85, 23 nov.) : Assets/Scripts/View/GameView.Partage.cs, Partage.cs, l'image dans
     le sous-dossier « partage » du cache privé (Assets/Plugins/Android/PawsPartage.androidlib), la feuille de partage
     d'Android, l'événement daily_share (docs/ANALYTICS.md) ; une phrase à la fin du §1 et une puce au §2 de chaque langue.
+  - La photo d'un grand tas envoyée (fr112, 30 nov.) : Assets/Scripts/View/GameView.PartageTas.cs, la même feuille de
+    partage, l'événement tas_share (docs/ANALYTICS.md) ; une phrase à la fin du §1 et une puce au §2 de chaque langue.
+  - Le film de 5 s d'un grand tas (fr113, 30 nov.) : Assets/Scripts/View/GameView.Film.cs, Film.cs, PawsFilm.java, le mp4
+    dans le même sous-dossier « partage » ; la phrase du §1 dit « une image ou un petit film », la puce du §2 « photo ou film ».
   - Contact : celui d'Acorn Crew et de Dev Idle (sylvain69740@gmail.com).
 
   PAGES OFFICIELLES (lues le 2026-11-12, ou par Acorn Crew le 2026-11-06) :
   - Google Mobile Ads, divulgation Play : https://developers.google.com/admob/android/privacy/play-data-disclosure
     (IP address, User product interactions, Diagnostic information, Device and Account identifiers : ad ID, app set ID ;
     « collected and shared automatically », « for advertising, analytics, and fraud prevention purposes », TLS).
+  - Unity Ads (carte 170, fr145), relu le 2026-12-08 : déclaration Play du SDK,
+    https://docs.unity.com/en-us/grow/ads/privacy/google-data-safety (« Last updated 14 days ago ») : collectées ET
+    partagées, requises, non éphémères : position approximative ; identifiants personnels (« App functionality ») ;
+    historique d'achats (pub, analyse) ; pages vues et taps « during the ad experience in the ad itself, not during
+    gameplay » ; autres actions dans l'appli (« app usage times to measure user retention ») ; diagnostics ; appareil ou
+    autres ID. Non collectés : position précise, nom, e-mail, plantages. Chiffré en transit, suppression possible.
+    Politique : https://unity.com/legal/game-player-and-app-user-privacy-policy. Refus : seules des pubs contextuelles
+    (signal du formulaire de Google, comme chez Acorn Crew, fr92). SDK 4.20.1, adaptateur AdMob 4.20.1.0.
   - Firebase : https://firebase.google.com/support/privacy ; https://firebase.google.com/docs/android/play-data-disclosure
   - Analytics : conservation https://support.google.com/analytics/answer/7667196 (2 mois) ; IP
     https://support.google.com/analytics/answer/12017362.
@@ -39,7 +51,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="Paws to Bed privacy policy: no account, local save, statistics only with your consent, ads from level 35.">
+<meta name="description" content="Paws to Bed privacy policy: no account, local save, statistics only with your consent, ads from level 10.">
 <title>Paws to Bed — Privacy Policy · Politique de confidentialité</title>
 <style>
 :root{color-scheme:light dark;--bg:#f6f4fc;--fg:#2c2748;--mute:#6c6690;--accent:#5b4fb8;--line:#ddd8f0;--chip:#fff}
@@ -89,7 +101,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <!-- ============================================================== ENGLISH -->
 <section id="en" lang="en">
 <h1>Paws to Bed — Privacy Policy</h1>
-<p class="date">Effective date: November 24, 2026</p>
+<p class="date">Effective date: December 8, 2026</p>
 <p><strong>Paws to Bed</strong> (Android package <code>com.goodapps.pawstobed</code>) is a puzzle game published by GoodApps Studio (“we”). This page explains, in plain words, what the game keeps on your device, what it can send, and the choices you have.</p>
 <div class="short">
 <h2>In short</h2>
@@ -97,20 +109,21 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <li><strong>No account</strong> to create. Your progress stays <strong>on your device</strong>.</li>
 <li>If you have a <strong>Google Play Games</strong> profile, the achievements you earn in the game also appear there (section 7).</li>
 <li>Gameplay statistics and crash reports go to Google Firebase <strong>only if you choose “Yes, happy to”</strong>.</li>
-<li>From level 35, the game may show an ad between two levels, never after a failed level. Ads are served by Google AdMob, which collects some data on its own (section 5). In Europe, the UK and Switzerland, Google asks for your consent first.</li>
+<li>From level 10, the game may show an ad between two levels, never after a failed level. Ads are served by Google AdMob, which collects some data on its own (section 5). In Europe, the UK and Switzerland, Google asks for your consent first.</li>
 <li>The optional “No Ads” purchase removes those ads for good. Payment is handled by Google Play; we never see your payment details.</li>
 <li>Never your name, email or contacts. We never sell data.</li>
 </ul>
 </div>
 
 <h2>1. What stays on your device</h2>
-<p>The game saves your progress in the app’s private storage: level reached, coins, helps, lives, the cats’ house, daily quests, sound and music settings, and your answer to the statistics question with the date you gave it (the record of your choice). We have no game server and never receive this file. If your phone’s system backup is on, it may keep a copy in your own Google account; we have no access to it. Uninstalling the game or clearing its data deletes everything. If you use Google Play Games, the game also keeps your progress in your Google Play Games account, so it comes back on a new phone. We have no access to it; you can delete it from the Google Play Games settings. If you tap the send button on the win card of a daily challenge you have just won, the game draws a picture of that pile (its shape, the date, your hearts left) in its private storage and opens Android’s share sheet: you choose the app and the person. The picture, a sentence and a link to the game’s store page go only where you send them, never to us; nothing leaves if you close the sheet.</p>
+<p>The game saves your progress in the app’s private storage: level reached, coins, helps, lives, the cats’ house, daily quests, sound and music settings, and your answer to the statistics question with the date you gave it (the record of your choice). We have no game server and never receive this file. If your phone’s system backup is on, it may keep a copy in your own Google account; we have no access to it. Uninstalling the game or clearing its data deletes everything. If you use Google Play Games, the game also keeps your progress in your Google Play Games account, so it comes back on a new phone. We have no access to it; you can delete it from the Google Play Games settings. If you tap the send button on the win card of a daily challenge you have just won, the game draws a picture of that pile (its shape, the date, your hearts left) in its private storage and opens Android’s share sheet: you choose the app and the person. The picture, a sentence and a link to the game’s store page go only where you send them, never to us; nothing leaves if you close the sheet. From level 41, the send button in the corner of the sleeping kitten’s picture on the win card works the same way: the game makes an image or a short film of that picture (the end of the pile, the level, the number of kittens, your cat’s name) in its private storage and opens the share sheet. Nothing leaves without your tap.</p>
 
 <h2>2. Statistics, if you say yes</h2>
 <p>If you agree, the game uses <strong>Google Analytics for Firebase</strong> and <strong>Firebase Crashlytics</strong>:</p>
 <ul>
 <li><strong>Game events:</strong> a level started, won or failed (level number, attempt, duration, helps used, hearts left), a help used, coins spent, a purchase made (which item and at which level, never the price or the receipt).</li>
 <li><strong>Daily challenge sent:</strong> that you opened the share sheet after winning the daily challenge (the day’s pile number, hearts left, your level), never who you sent it to, or whether you did.</li>
+<li><strong>Pile photo or film sent:</strong> that you opened the share sheet from the win card of a level from 41 on (the level, the number of kittens in the pile, photo or film), never who you sent it to, or whether you did.</li>
 <li><strong>Events recorded automatically by Firebase:</strong> first launch, session start, time in the app, app or system update, uninstall.</li>
 <li><strong>Technical information:</strong> device brand and model, Android version, app version, language.</li>
 <li><strong>Random identifiers</strong> created at installation (app instance ID, Crashlytics and Firebase installation IDs). They change if you reinstall the game or clear its data.</li>
@@ -131,8 +144,9 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <p>Open <strong>Settings</strong> (the button at the bottom left of the game) and tap the line <strong>“Share stats”</strong>: the question opens again. Your new choice applies immediately, and nothing in the game changes either way.</p>
 
 <h2>5. Ads (Google AdMob)</h2>
-<p>From level 35, the game may show a full-screen ad between two levels: never after a failed level, never before level 35, and at most one every few minutes. The ads are served by <strong>Google AdMob</strong> (Google Mobile Ads SDK). To show ads, measure them and prevent fraud, this SDK collects and shares with Google: your IP address (which gives an approximate location), your interactions with the ads (launches, taps, video views), diagnostic information about the app and the SDK, and device identifiers (the advertising ID and the app set ID). This data is encrypted in transit.</p>
+<p>From level 10, the game may show a full-screen ad between two levels: never after a failed level, never before level 10, and at most one every few minutes. The ads are served by <strong>Google AdMob</strong> (Google Mobile Ads SDK). To show ads, measure them and prevent fraud, this SDK collects and shares with Google: your IP address (which gives an approximate location), your interactions with the ads (launches, taps, video views), diagnostic information about the app and the SDK, and device identifiers (the advertising ID and the app set ID). This data is encrypted in transit.</p>
 <p><strong>In the European Economic Area, the UK and Switzerland</strong>, Google’s consent form opens before any ad request; you choose whether ads may be personalised. You can reopen it from Settings. <strong>Everywhere</strong>, you can reset or delete your advertising ID in your phone’s settings (Google › Ads).</p>
+<p><strong>Unity Ads</strong> (Unity Technologies) can also bid for these same ads through Google AdMob’s mediation; when it wins, its ad shows at the same moment, in the same place. According to its own Google Play declaration (read on December 8, 2026), its SDK then collects and shares: your IP address (approximate location), personal identifiers, device identifiers such as the advertising ID, app diagnostics, your views and taps inside its ads (never during play), how long the game is used, and purchase history. It never receives your name, email or phone number. Unity Ads uses this data to show and measure ads and to prevent fraud, under its own <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener noreferrer">privacy policy</a>, and encrypts it in transit. It follows the same consent rule: in Europe, the UK and Switzerland nothing is requested before Google’s form, and if you refuse personalised ads, it only shows ads that are not based on your interests.</p>
 <p>Google uses this data under its own policy: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">How Google uses information from sites or apps that use its services</a>.</p>
 
 <h2>6. The “No Ads” purchase</h2>
@@ -150,7 +164,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 </ul>
 
 <h2>9. Who processes the data, and where</h2>
-<p>For statistics, Google acts on our behalf as a service provider (“data processor”), under the Firebase terms. For ads, Google also uses the data for its own purposes, as described in section 5. Data may be processed in any country where Google has facilities, with the safeguards set out in Google’s terms. We do not share data with anyone else, and we never sell it.</p>
+<p>For statistics, Google acts on our behalf as a service provider (“data processor”), under the Firebase terms. For ads, Google also uses the data for its own purposes, as described in section 5. Data may be processed in any country where Google has facilities, with the safeguards set out in Google’s terms. Apart from Google, and Unity Ads for ads (section 5), we do not share data with anyone, and we never sell it.</p>
 <p>More: <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Privacy and Security in Firebase</a> · <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a></p>
 
 <h2>10. Permissions</h2>
@@ -172,7 +186,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <!-- ============================================================== FRANÇAIS -->
 <section id="fr" lang="fr">
 <h1>Paws to Bed — Politique de confidentialité</h1>
-<p class="date">Date d’effet : 24 novembre 2026</p>
+<p class="date">Date d’effet : 8 décembre 2026</p>
 <p><strong>Paws to Bed</strong> (package Android <code>com.goodapps.pawstobed</code>) est un jeu de réflexion publié par GoodApps Studio (« nous »). Cette page explique simplement ce que le jeu garde sur votre appareil, ce qu’il peut envoyer, et les choix que vous avez.</p>
 <div class="short">
 <h2>L’essentiel</h2>
@@ -180,20 +194,21 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <li><strong>Aucun compte</strong> à créer. Votre progression reste <strong>sur votre appareil</strong>.</li>
 <li>Si vous avez un profil <strong>Google Play Jeux</strong>, les succès gagnés dans le jeu s’y affichent aussi (section 7).</li>
 <li>Les statistiques de jeu et les rapports de plantage partent vers Google Firebase <strong>seulement si vous choisissez « Oui, volontiers »</strong>.</li>
-<li>À partir du niveau 35, le jeu peut montrer une pub entre deux niveaux, jamais après un niveau raté. Les pubs viennent de Google AdMob, qui collecte lui-même certaines données (section 5). En Europe, au Royaume-Uni et en Suisse, Google demande d’abord votre consentement.</li>
+<li>À partir du niveau 10, le jeu peut montrer une pub entre deux niveaux, jamais après un niveau raté. Les pubs viennent de Google AdMob, qui collecte lui-même certaines données (section 5). En Europe, au Royaume-Uni et en Suisse, Google demande d’abord votre consentement.</li>
 <li>L’achat facultatif « Sans pub » retire ces pubs pour de bon. Le paiement passe par Google Play ; nous ne voyons jamais vos données de paiement.</li>
 <li>Jamais votre nom, votre e-mail ni vos contacts. Nous ne vendons aucune donnée.</li>
 </ul>
 </div>
 
 <h2>1. Ce qui reste sur votre appareil</h2>
-<p>Le jeu enregistre votre progression dans le stockage privé de l’appli : niveau atteint, pièces, aides, vies, la maison des chats, quêtes du jour, réglages du son et de la musique, et votre réponse à la question des statistiques avec sa date (la trace de votre choix). Nous n’avons aucun serveur de jeu et ne recevons jamais ce fichier. Si la sauvegarde système de votre téléphone est activée, elle peut en garder une copie dans votre propre compte Google ; nous n’y avons pas accès. Désinstaller le jeu ou effacer ses données supprime tout. Si vous utilisez Google Play Jeux, le jeu garde aussi votre progression dans votre compte Google Play Jeux, pour la retrouver sur un nouveau téléphone. Nous n’y avons pas accès ; vous pouvez la supprimer depuis les paramètres de Google Play Jeux. Si vous touchez le bouton d’envoi sur la carte « Bravo ! » d’un défi du jour que vous venez de gagner, le jeu dessine l’image de ce tas (sa forme, la date, vos cœurs restants) dans son stockage privé et ouvre la feuille de partage d’Android : vous choisissez l’appli et la personne. L’image, une phrase et le lien de la fiche du jeu ne vont que là où vous les envoyez, jamais chez nous ; rien ne part si vous fermez la feuille.</p>
+<p>Le jeu enregistre votre progression dans le stockage privé de l’appli : niveau atteint, pièces, aides, vies, la maison des chats, quêtes du jour, réglages du son et de la musique, et votre réponse à la question des statistiques avec sa date (la trace de votre choix). Nous n’avons aucun serveur de jeu et ne recevons jamais ce fichier. Si la sauvegarde système de votre téléphone est activée, elle peut en garder une copie dans votre propre compte Google ; nous n’y avons pas accès. Désinstaller le jeu ou effacer ses données supprime tout. Si vous utilisez Google Play Jeux, le jeu garde aussi votre progression dans votre compte Google Play Jeux, pour la retrouver sur un nouveau téléphone. Nous n’y avons pas accès ; vous pouvez la supprimer depuis les paramètres de Google Play Jeux. Si vous touchez le bouton d’envoi sur la carte « Bravo ! » d’un défi du jour que vous venez de gagner, le jeu dessine l’image de ce tas (sa forme, la date, vos cœurs restants) dans son stockage privé et ouvre la feuille de partage d’Android : vous choisissez l’appli et la personne. L’image, une phrase et le lien de la fiche du jeu ne vont que là où vous les envoyez, jamais chez nous ; rien ne part si vous fermez la feuille. Dès le niveau 41, le bouton d’envoi au coin du tableau du chaton couché, sur la carte « Bravo ! », fait de même : le jeu fait de ce tableau une image ou un petit film (la fin du tas, le niveau, le nombre de chatons, le nom de votre chat) dans son stockage privé et ouvre la feuille de partage. Rien ne part sans votre toucher.</p>
 
 <h2>2. Les statistiques, si vous dites oui</h2>
 <p>Si vous acceptez, le jeu utilise <strong>Google Analytics pour Firebase</strong> et <strong>Firebase Crashlytics</strong> :</p>
 <ul>
 <li><strong>Événements de jeu :</strong> un niveau commencé, gagné ou raté (numéro, essai, durée, aides utilisées, cœurs restants), une aide utilisée, des pièces dépensées, un achat (quel article et à quel niveau, jamais le prix ni le reçu).</li>
 <li><strong>Défi du jour envoyé :</strong> le fait que vous avez ouvert la feuille de partage après avoir gagné le défi du jour (le numéro du tas, les cœurs restants, votre niveau), jamais à qui vous l’envoyez, ni si vous l’avez envoyé.</li>
+<li><strong>Photo ou film d’un tas envoyé :</strong> le fait que vous avez ouvert la feuille de partage depuis la carte « Bravo ! » d’un niveau à partir du 41 (le niveau, le nombre de chatons du tas, photo ou film), jamais à qui vous l’envoyez, ni si vous l’avez envoyée.</li>
 <li><strong>Événements enregistrés automatiquement par Firebase :</strong> premier lancement, début de session, temps passé, mise à jour de l’appli ou du système, désinstallation.</li>
 <li><strong>Informations techniques :</strong> marque et modèle de l’appareil, version d’Android, version de l’appli, langue.</li>
 <li><strong>Identifiants aléatoires</strong> créés à l’installation (identifiant d’instance, identifiants d’installation Crashlytics et Firebase). Ils changent si vous réinstallez le jeu ou effacez ses données.</li>
@@ -214,8 +229,9 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <p>Ouvrez les <strong>Réglages</strong> (le bouton en bas à gauche du jeu) et touchez la ligne <strong>« Partager les stats »</strong> : la question s’ouvre de nouveau. Votre nouveau choix s’applique tout de suite, et rien ne change dans le jeu.</p>
 
 <h2>5. Les pubs (Google AdMob)</h2>
-<p>À partir du niveau 35, le jeu peut montrer une pub plein écran entre deux niveaux : jamais après un niveau raté, jamais avant le niveau 35, et au plus une toutes les quelques minutes. Les pubs sont servies par <strong>Google AdMob</strong> (SDK Google Mobile Ads). Pour afficher les pubs, les mesurer et lutter contre la fraude, ce SDK collecte et partage avec Google : votre adresse IP (qui donne une position approximative), vos interactions avec les pubs (affichages, touchers, vidéos vues), des informations de diagnostic sur l’appli et le SDK, et des identifiants de l’appareil (l’identifiant publicitaire et l’identifiant de groupe d’applis). Ces données sont chiffrées pendant leur transit.</p>
+<p>À partir du niveau 10, le jeu peut montrer une pub plein écran entre deux niveaux : jamais après un niveau raté, jamais avant le niveau 10, et au plus une toutes les quelques minutes. Les pubs sont servies par <strong>Google AdMob</strong> (SDK Google Mobile Ads). Pour afficher les pubs, les mesurer et lutter contre la fraude, ce SDK collecte et partage avec Google : votre adresse IP (qui donne une position approximative), vos interactions avec les pubs (affichages, touchers, vidéos vues), des informations de diagnostic sur l’appli et le SDK, et des identifiants de l’appareil (l’identifiant publicitaire et l’identifiant de groupe d’applis). Ces données sont chiffrées pendant leur transit.</p>
 <p><strong>Dans l’Espace économique européen, au Royaume-Uni et en Suisse</strong>, le formulaire de consentement de Google s’ouvre avant toute demande de pub ; vous choisissez si les pubs peuvent être personnalisées. Vous pouvez le rouvrir depuis les Réglages. <strong>Partout</strong>, vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres du téléphone (Google › Annonces).</p>
+<p><strong>Unity Ads</strong> (Unity Technologies) peut aussi enchérir sur ces mêmes pubs par la médiation de Google AdMob ; quand elle l’emporte, sa pub s’affiche au même moment, au même endroit. D’après sa propre déclaration sur Google Play (relue le 8 décembre 2026), son SDK collecte et partage alors : votre adresse IP (position approximative), des identifiants personnels, des identifiants de l’appareil comme l’identifiant publicitaire, des diagnostics de l’appli, vos affichages et touchers dans ses pubs (jamais pendant la partie), le temps passé dans le jeu, et l’historique d’achats. Elle ne reçoit jamais votre nom, votre e-mail ni votre numéro de téléphone. Unity Ads utilise ces données pour afficher et mesurer les pubs et lutter contre la fraude, selon sa propre <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener noreferrer">politique de confidentialité</a>, et les chiffre pendant leur transit. Elle suit la même règle de consentement : en Europe, au Royaume-Uni et en Suisse, rien n’est demandé avant le formulaire de Google, et si vous refusez les pubs personnalisées, elle ne montre que des pubs qui ne reposent pas sur vos centres d’intérêt.</p>
 <p>Google utilise ces données selon ses propres règles : <a href="https://policies.google.com/technologies/partner-sites?hl=fr" rel="noopener noreferrer">Comment Google utilise les informations des sites ou applications qui utilisent ses services</a>.</p>
 
 <h2>6. L’achat « Sans pub »</h2>
@@ -233,7 +249,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 </ul>
 
 <h2>9. Qui traite les données, et où</h2>
-<p>Pour les statistiques, Google agit pour notre compte, comme sous-traitant, selon les conditions de Firebase. Pour les pubs, Google utilise aussi les données pour ses propres finalités (section 5). Les données peuvent être traitées dans tout pays où Google a des installations, avec les garanties prévues par ses conditions. Nous ne partageons les données avec personne d’autre, et ne les vendons jamais.</p>
+<p>Pour les statistiques, Google agit pour notre compte, comme sous-traitant, selon les conditions de Firebase. Pour les pubs, Google utilise aussi les données pour ses propres finalités (section 5). Les données peuvent être traitées dans tout pays où Google a des installations, avec les garanties prévues par ses conditions. En dehors de Google, et d’Unity Ads pour les pubs (section 5), nous ne partageons les données avec personne, et ne les vendons jamais.</p>
 <p>En savoir plus : <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Confidentialité et sécurité dans Firebase</a> · <a href="https://policies.google.com/privacy?hl=fr" rel="noopener noreferrer">Règles de confidentialité de Google</a></p>
 
 <h2>10. Autorisations</h2>
@@ -255,7 +271,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <!-- ============================================================== ESPAÑOL -->
 <section id="es" lang="es">
 <h1>Paws to Bed — Política de privacidad</h1>
-<p class="date">Fecha de entrada en vigor: 24 de noviembre de 2026</p>
+<p class="date">Fecha de entrada en vigor: 8 de diciembre de 2026</p>
 <p><strong>Paws to Bed</strong> (paquete de Android <code>com.goodapps.pawstobed</code>) es un juego de puzles publicado por GoodApps Studio («nosotros»). Esta página explica, con palabras sencillas, qué guarda el juego en tu dispositivo, qué puede enviar y qué opciones tienes.</p>
 <div class="short">
 <h2>En resumen</h2>
@@ -263,20 +279,21 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <li><strong>Sin cuenta</strong> que crear. Tu progreso se queda <strong>en tu dispositivo</strong>.</li>
 <li>Si tienes un perfil de <strong>Google Play Juegos</strong>, los logros que ganas en el juego también aparecen allí (sección 7).</li>
 <li>Las estadísticas de juego y los informes de errores se envían a Google Firebase <strong>solo si eliges «Sí, claro»</strong>.</li>
-<li>A partir del nivel 35, el juego puede mostrar un anuncio entre dos niveles, nunca después de un nivel fallido. Los anuncios los sirve Google AdMob, que recoge algunos datos por su cuenta (sección 5). En Europa, el Reino Unido y Suiza, Google te pide primero tu consentimiento.</li>
+<li>A partir del nivel 10, el juego puede mostrar un anuncio entre dos niveles, nunca después de un nivel fallido. Los anuncios los sirve Google AdMob, que recoge algunos datos por su cuenta (sección 5). En Europa, el Reino Unido y Suiza, Google te pide primero tu consentimiento.</li>
 <li>La compra opcional «Sin anuncios» los quita para siempre. El pago lo gestiona Google Play; nunca vemos tus datos de pago.</li>
 <li>Nunca tu nombre, tu correo ni tus contactos. Nunca vendemos datos.</li>
 </ul>
 </div>
 
 <h2>1. Lo que se queda en tu dispositivo</h2>
-<p>El juego guarda tu progreso en el almacenamiento privado de la app: nivel alcanzado, monedas, ayudas, vidas, la casa de los gatos, misiones del día, ajustes de sonido y música, y tu respuesta a la pregunta de las estadísticas con su fecha (la constancia de tu elección). No tenemos servidor de juego y nunca recibimos este archivo. Si la copia de seguridad del sistema está activada, puede guardar una copia en tu propia cuenta de Google; no tenemos acceso a ella. Desinstalar el juego o borrar sus datos lo elimina todo. Si usas Google Play Juegos, el juego también guarda tu progreso en tu cuenta de Google Play Juegos, para recuperarlo en un teléfono nuevo. No tenemos acceso a él; puedes borrarlo desde los ajustes de Google Play Juegos. Si tocas el botón de enviar en la tarjeta de victoria de un desafío del día que acabas de ganar, el juego dibuja una imagen de ese montón (su forma, la fecha, tus corazones restantes) en su almacenamiento privado y abre el menú para compartir de Android: tú eliges la app y la persona. La imagen, una frase y el enlace a la ficha del juego solo van adonde tú los envías, nunca a nosotros; si cierras el menú, no sale nada.</p>
+<p>El juego guarda tu progreso en el almacenamiento privado de la app: nivel alcanzado, monedas, ayudas, vidas, la casa de los gatos, misiones del día, ajustes de sonido y música, y tu respuesta a la pregunta de las estadísticas con su fecha (la constancia de tu elección). No tenemos servidor de juego y nunca recibimos este archivo. Si la copia de seguridad del sistema está activada, puede guardar una copia en tu propia cuenta de Google; no tenemos acceso a ella. Desinstalar el juego o borrar sus datos lo elimina todo. Si usas Google Play Juegos, el juego también guarda tu progreso en tu cuenta de Google Play Juegos, para recuperarlo en un teléfono nuevo. No tenemos acceso a él; puedes borrarlo desde los ajustes de Google Play Juegos. Si tocas el botón de enviar en la tarjeta de victoria de un desafío del día que acabas de ganar, el juego dibuja una imagen de ese montón (su forma, la fecha, tus corazones restantes) en su almacenamiento privado y abre el menú para compartir de Android: tú eliges la app y la persona. La imagen, una frase y el enlace a la ficha del juego solo van adonde tú los envías, nunca a nosotros; si cierras el menú, no sale nada. Desde el nivel 41, el botón de enviar en la esquina del cuadro del gatito dormido, en la tarjeta de victoria, funciona igual: el juego hace con ese cuadro una imagen o un pequeño vídeo (el final del montón, el nivel, el número de gatitos, el nombre de tu gato) en su almacenamiento privado y abre el menú para compartir. No sale nada sin que lo toques.</p>
 
 <h2>2. Las estadísticas, si dices que sí</h2>
 <p>Si aceptas, el juego usa <strong>Google Analytics para Firebase</strong> y <strong>Firebase Crashlytics</strong>:</p>
 <ul>
 <li><strong>Eventos de juego:</strong> un nivel empezado, ganado o fallido (número, intento, duración, ayudas usadas, corazones restantes), una ayuda usada, monedas gastadas, una compra (qué artículo y en qué nivel, nunca el precio ni el recibo).</li>
 <li><strong>Desafío del día enviado:</strong> que abriste el menú para compartir tras ganar el desafío del día (el número del montón, los corazones restantes, tu nivel), nunca a quién lo envías ni si llegaste a enviarlo.</li>
+<li><strong>Foto o vídeo de un montón enviado:</strong> que abriste el menú para compartir desde la tarjeta de victoria de un nivel a partir del 41 (el nivel, el número de gatitos del montón, foto o vídeo), nunca a quién la envías ni si llegaste a enviarla.</li>
 <li><strong>Eventos registrados automáticamente por Firebase:</strong> primer inicio, inicio de sesión, tiempo en la app, actualización de la app o del sistema, desinstalación.</li>
 <li><strong>Información técnica:</strong> marca y modelo del dispositivo, versión de Android, versión de la app, idioma.</li>
 <li><strong>Identificadores aleatorios</strong> creados al instalar (ID de instancia, ID de instalación de Crashlytics y Firebase). Cambian si reinstalas el juego o borras sus datos.</li>
@@ -297,8 +314,9 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <p>Abre los <strong>Ajustes</strong> (el botón abajo a la izquierda del juego) y toca la línea <strong>«Compartir estadísticas»</strong>: la pregunta vuelve a abrirse. Tu nueva elección se aplica al momento, y nada cambia en el juego.</p>
 
 <h2>5. Los anuncios (Google AdMob)</h2>
-<p>A partir del nivel 35, el juego puede mostrar un anuncio a pantalla completa entre dos niveles: nunca después de un nivel fallido, nunca antes del nivel 35 y, como mucho, uno cada pocos minutos. Los anuncios los sirve <strong>Google AdMob</strong> (SDK de Google Mobile Ads). Para mostrar los anuncios, medirlos y evitar el fraude, este SDK recoge y comparte con Google: tu dirección IP (que da una ubicación aproximada), tus interacciones con los anuncios (aperturas, toques, vídeos vistos), información de diagnóstico de la app y del SDK, e identificadores del dispositivo (el ID de publicidad y el ID de conjunto de apps). Estos datos se cifran en tránsito.</p>
+<p>A partir del nivel 10, el juego puede mostrar un anuncio a pantalla completa entre dos niveles: nunca después de un nivel fallido, nunca antes del nivel 10 y, como mucho, uno cada pocos minutos. Los anuncios los sirve <strong>Google AdMob</strong> (SDK de Google Mobile Ads). Para mostrar los anuncios, medirlos y evitar el fraude, este SDK recoge y comparte con Google: tu dirección IP (que da una ubicación aproximada), tus interacciones con los anuncios (aperturas, toques, vídeos vistos), información de diagnóstico de la app y del SDK, e identificadores del dispositivo (el ID de publicidad y el ID de conjunto de apps). Estos datos se cifran en tránsito.</p>
 <p><strong>En el Espacio Económico Europeo, el Reino Unido y Suiza</strong>, el formulario de consentimiento de Google se abre antes de cualquier solicitud de anuncios; tú eliges si los anuncios pueden personalizarse. Puedes volver a abrirlo desde los Ajustes. <strong>En todas partes</strong>, puedes restablecer o eliminar tu ID de publicidad en los ajustes del teléfono (Google › Anuncios).</p>
+<p><strong>Unity Ads</strong> (Unity Technologies) también puede pujar por estos mismos anuncios a través de la mediación de Google AdMob; cuando gana, su anuncio aparece en el mismo momento y en el mismo lugar. Según su propia declaración en Google Play (leída el 8 de diciembre de 2026), su SDK recoge y comparte: tu dirección IP (ubicación aproximada), identificadores personales, identificadores del dispositivo como el ID de publicidad, diagnósticos de la app, tus visualizaciones y toques dentro de sus anuncios (nunca durante la partida), el tiempo de uso del juego y el historial de compras. Nunca recibe tu nombre, tu correo ni tu número de teléfono. Unity Ads usa estos datos para mostrar y medir anuncios y prevenir el fraude, según su propia <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener noreferrer">política de privacidad</a>, y los cifra en tránsito. Sigue la misma regla de consentimiento: en Europa, el Reino Unido y Suiza no se pide nada antes del formulario de Google y, si rechazas los anuncios personalizados, solo muestra anuncios que no se basan en tus intereses.</p>
 <p>Google usa estos datos según su propia política: <a href="https://policies.google.com/technologies/partner-sites?hl=es" rel="noopener noreferrer">Cómo utiliza Google la información de sitios web o aplicaciones que utilizan sus servicios</a>.</p>
 
 <h2>6. La compra «Sin anuncios»</h2>
@@ -316,7 +334,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 </ul>
 
 <h2>9. Quién trata los datos, y dónde</h2>
-<p>Para las estadísticas, Google actúa en nuestro nombre como encargado del tratamiento, según las condiciones de Firebase. Para los anuncios, Google también usa los datos para sus propios fines (sección 5). Los datos pueden tratarse en cualquier país donde Google tenga instalaciones, con las garantías de sus condiciones. No compartimos los datos con nadie más y nunca los vendemos.</p>
+<p>Para las estadísticas, Google actúa en nuestro nombre como encargado del tratamiento, según las condiciones de Firebase. Para los anuncios, Google también usa los datos para sus propios fines (sección 5). Los datos pueden tratarse en cualquier país donde Google tenga instalaciones, con las garantías de sus condiciones. Aparte de Google, y de Unity Ads para los anuncios (sección 5), no compartimos los datos con nadie y nunca los vendemos.</p>
 <p>Más información: <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Privacidad y seguridad en Firebase</a> · <a href="https://policies.google.com/privacy?hl=es" rel="noopener noreferrer">Política de privacidad de Google</a></p>
 
 <h2>10. Permisos</h2>
@@ -338,7 +356,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <!-- ============================================================== DEUTSCH -->
 <section id="de" lang="de">
 <h1>Paws to Bed — Datenschutzerklärung</h1>
-<p class="date">Gültig ab: 24. November 2026</p>
+<p class="date">Gültig ab: 8. Dezember 2026</p>
 <p><strong>Paws to Bed</strong> (Android-Paket <code>com.goodapps.pawstobed</code>) ist ein Puzzlespiel von GoodApps Studio („wir“). Diese Seite erklärt in einfachen Worten, was das Spiel auf deinem Gerät speichert, was es senden kann und welche Wahl du hast.</p>
 <div class="short">
 <h2>Kurz gesagt</h2>
@@ -346,20 +364,21 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <li><strong>Kein Konto</strong> nötig. Dein Fortschritt bleibt <strong>auf deinem Gerät</strong>.</li>
 <li>Wenn du ein <strong>Google Play Spiele</strong>-Profil hast, erscheinen die Erfolge, die du im Spiel sammelst, auch dort (Abschnitt 7).</li>
 <li>Spielstatistiken und Absturzberichte gehen an Google Firebase, <strong>nur wenn du „Ja, gern“ wählst</strong>.</li>
-<li>Ab Level 35 kann das Spiel zwischen zwei Levels eine Werbung zeigen, nie nach einem verlorenen Level. Die Werbung kommt von Google AdMob, das selbst einige Daten erhebt (Abschnitt 5). In Europa, im Vereinigten Königreich und in der Schweiz fragt Google zuerst nach deiner Einwilligung.</li>
+<li>Ab Level 10 kann das Spiel zwischen zwei Levels eine Werbung zeigen, nie nach einem verlorenen Level. Die Werbung kommt von Google AdMob, das selbst einige Daten erhebt (Abschnitt 5). In Europa, im Vereinigten Königreich und in der Schweiz fragt Google zuerst nach deiner Einwilligung.</li>
 <li>Der freiwillige Kauf „Ohne Werbung“ entfernt diese Werbung für immer. Die Zahlung läuft über Google Play; deine Zahlungsdaten sehen wir nie.</li>
 <li>Nie dein Name, deine E-Mail oder deine Kontakte. Wir verkaufen keine Daten.</li>
 </ul>
 </div>
 
 <h2>1. Was auf deinem Gerät bleibt</h2>
-<p>Das Spiel speichert deinen Fortschritt im privaten Speicher der App: erreichtes Level, Münzen, Hilfen, Leben, das Katzenhaus, Tagesaufgaben, Ton- und Musikeinstellungen sowie deine Antwort auf die Statistik-Frage mit Datum (der Nachweis deiner Wahl). Wir haben keinen Spielserver und erhalten diese Datei nie. Ist die Systemsicherung deines Telefons aktiv, kann sie eine Kopie in deinem eigenen Google-Konto behalten; darauf haben wir keinen Zugriff. Wenn du das Spiel deinstallierst oder seine Daten löschst, ist alles weg. Wenn du Google Play Spiele nutzt, speichert das Spiel deinen Fortschritt auch in deinem Google Play Spiele-Konto, damit er auf einem neuen Handy zurückkommt. Wir haben keinen Zugriff darauf; du kannst ihn in den Einstellungen von Google Play Spiele löschen. Wenn du nach einer gewonnenen Tages-Challenge auf der Siegeskarte auf den Senden-Knopf tippst, zeichnet das Spiel ein Bild dieses Haufens (seine Form, das Datum, deine übrigen Herzen) in seinen privaten Speicher und öffnet das Teilen-Menü von Android: Du wählst die App und die Person. Das Bild, ein Satz und ein Link zur Store-Seite des Spiels gehen nur dorthin, wohin du sie schickst, nie an uns; schließt du das Menü, geht nichts raus.</p>
+<p>Das Spiel speichert deinen Fortschritt im privaten Speicher der App: erreichtes Level, Münzen, Hilfen, Leben, das Katzenhaus, Tagesaufgaben, Ton- und Musikeinstellungen sowie deine Antwort auf die Statistik-Frage mit Datum (der Nachweis deiner Wahl). Wir haben keinen Spielserver und erhalten diese Datei nie. Ist die Systemsicherung deines Telefons aktiv, kann sie eine Kopie in deinem eigenen Google-Konto behalten; darauf haben wir keinen Zugriff. Wenn du das Spiel deinstallierst oder seine Daten löschst, ist alles weg. Wenn du Google Play Spiele nutzt, speichert das Spiel deinen Fortschritt auch in deinem Google Play Spiele-Konto, damit er auf einem neuen Handy zurückkommt. Wir haben keinen Zugriff darauf; du kannst ihn in den Einstellungen von Google Play Spiele löschen. Wenn du nach einer gewonnenen Tages-Challenge auf der Siegeskarte auf den Senden-Knopf tippst, zeichnet das Spiel ein Bild dieses Haufens (seine Form, das Datum, deine übrigen Herzen) in seinen privaten Speicher und öffnet das Teilen-Menü von Android: Du wählst die App und die Person. Das Bild, ein Satz und ein Link zur Store-Seite des Spiels gehen nur dorthin, wohin du sie schickst, nie an uns; schließt du das Menü, geht nichts raus. Ab Level 41 funktioniert die Senden-Schaltfläche in der Ecke des Bildes mit dem schlafenden Kätzchen auf der Siegeskarte genauso: Das Spiel macht daraus ein Bild oder einen kurzen Film (das Ende des Haufens, das Level, die Zahl der Kätzchen, den Namen deiner Katze) im privaten Speicher und öffnet das Teilen-Menü. Ohne dein Tippen geht nichts raus.</p>
 
 <h2>2. Statistiken, wenn du Ja sagst</h2>
 <p>Wenn du zustimmst, nutzt das Spiel <strong>Google Analytics für Firebase</strong> und <strong>Firebase Crashlytics</strong>:</p>
 <ul>
 <li><strong>Spielereignisse:</strong> ein Level begonnen, gewonnen oder verloren (Nummer, Versuch, Dauer, genutzte Hilfen, übrige Herzen), eine genutzte Hilfe, ausgegebene Münzen, ein Kauf (welcher Artikel und in welchem Level, nie der Preis oder der Beleg).</li>
 <li><strong>Tages-Challenge gesendet:</strong> dass du nach einer gewonnenen Tages-Challenge das Teilen-Menü geöffnet hast (Nummer des Haufens, übrige Herzen, dein Level), nie an wen und ob du es geschickt hast.</li>
+<li><strong>Foto oder Film eines Haufens gesendet:</strong> dass du auf der Siegeskarte eines Levels ab 41 das Teilen-Menü geöffnet hast (das Level, die Zahl der Kätzchen im Haufen, Foto oder Film), nie an wen und ob du es geschickt hast.</li>
 <li><strong>Automatisch von Firebase erfasste Ereignisse:</strong> erster Start, Sitzungsbeginn, Zeit in der App, App- oder System-Update, Deinstallation.</li>
 <li><strong>Technische Angaben:</strong> Marke und Modell des Geräts, Android-Version, App-Version, Sprache.</li>
 <li><strong>Zufällige Kennungen</strong>, die bei der Installation entstehen (App-Instanz-ID, Installations-IDs von Crashlytics und Firebase). Sie ändern sich, wenn du das Spiel neu installierst oder seine Daten löschst.</li>
@@ -380,8 +399,9 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <p>Öffne die <strong>Einstellungen</strong> (die Schaltfläche unten links im Spiel) und tippe auf die Zeile <strong>„Statistiken teilen“</strong>: Die Frage öffnet sich erneut. Deine neue Wahl gilt sofort, und im Spiel ändert sich nichts.</p>
 
 <h2>5. Werbung (Google AdMob)</h2>
-<p>Ab Level 35 kann das Spiel zwischen zwei Levels eine Vollbildwerbung zeigen: nie nach einem verlorenen Level, nie vor Level 35 und höchstens eine alle paar Minuten. Die Werbung liefert <strong>Google AdMob</strong> (Google Mobile Ads SDK). Um Werbung anzuzeigen, zu messen und Betrug zu verhindern, erhebt dieses SDK und teilt mit Google: deine IP-Adresse (die einen ungefähren Standort ergibt), deine Interaktionen mit der Werbung (Starts, Tippen, angesehene Videos), Diagnoseinformationen über App und SDK sowie Gerätekennungen (die Werbe-ID und die App-Set-ID). Diese Daten werden bei der Übertragung verschlüsselt.</p>
+<p>Ab Level 10 kann das Spiel zwischen zwei Levels eine Vollbildwerbung zeigen: nie nach einem verlorenen Level, nie vor Level 10 und höchstens eine alle paar Minuten. Die Werbung liefert <strong>Google AdMob</strong> (Google Mobile Ads SDK). Um Werbung anzuzeigen, zu messen und Betrug zu verhindern, erhebt dieses SDK und teilt mit Google: deine IP-Adresse (die einen ungefähren Standort ergibt), deine Interaktionen mit der Werbung (Starts, Tippen, angesehene Videos), Diagnoseinformationen über App und SDK sowie Gerätekennungen (die Werbe-ID und die App-Set-ID). Diese Daten werden bei der Übertragung verschlüsselt.</p>
 <p><strong>Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz</strong> öffnet sich vor jeder Werbeanfrage das Einwilligungsformular von Google; du entscheidest, ob Werbung personalisiert werden darf. Du kannst es in den Einstellungen wieder öffnen. <strong>Überall</strong> kannst du deine Werbe-ID in den Telefoneinstellungen zurücksetzen oder löschen (Google › Anzeigen).</p>
+<p><strong>Unity Ads</strong> (Unity Technologies) kann über die Mediation von Google AdMob ebenfalls auf dieselben Anzeigen bieten; gewinnt es, erscheint seine Werbung im selben Moment an derselben Stelle. Laut seiner eigenen Erklärung bei Google Play (gelesen am 8. Dezember 2026) erhebt und teilt sein SDK dann: deine IP-Adresse (ungefährer Standort), persönliche Kennungen, Gerätekennungen wie die Werbe-ID, App-Diagnosedaten, deine Aufrufe und Tipps in seinen Anzeigen (nie während des Spiels), wie lange das Spiel genutzt wird, und den Kaufverlauf. Es erhält nie deinen Namen, deine E-Mail-Adresse oder deine Telefonnummer. Unity Ads nutzt diese Daten, um Werbung zu zeigen und zu messen und Betrug zu verhindern, nach seiner eigenen <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener noreferrer">Datenschutzerklärung</a>, und verschlüsselt sie bei der Übertragung. Es folgt derselben Einwilligungsregel: In Europa, im Vereinigten Königreich und in der Schweiz wird vor Googles Formular nichts angefragt, und wenn du personalisierte Werbung ablehnst, zeigt es nur Werbung, die nicht auf deinen Interessen beruht.</p>
 <p>Google nutzt diese Daten nach seinen eigenen Regeln: <a href="https://policies.google.com/technologies/partner-sites?hl=de" rel="noopener noreferrer">Wie Google Informationen von Websites oder Apps verwendet, die Google-Dienste nutzen</a>.</p>
 
 <h2>6. Der Kauf „Ohne Werbung“</h2>
@@ -399,7 +419,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 </ul>
 
 <h2>9. Wer die Daten verarbeitet, und wo</h2>
-<p>Für die Statistiken handelt Google in unserem Auftrag als Auftragsverarbeiter, nach den Firebase-Bedingungen. Für die Werbung nutzt Google die Daten auch für eigene Zwecke (Abschnitt 5). Die Daten können in jedem Land verarbeitet werden, in dem Google Einrichtungen hat, mit den Garantien seiner Bedingungen. Wir geben die Daten an niemanden sonst weiter und verkaufen sie nie.</p>
+<p>Für die Statistiken handelt Google in unserem Auftrag als Auftragsverarbeiter, nach den Firebase-Bedingungen. Für die Werbung nutzt Google die Daten auch für eigene Zwecke (Abschnitt 5). Die Daten können in jedem Land verarbeitet werden, in dem Google Einrichtungen hat, mit den Garantien seiner Bedingungen. Außer an Google, und für Werbung an Unity Ads (Abschnitt 5), geben wir die Daten an niemanden weiter und verkaufen sie nie.</p>
 <p>Mehr: <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Datenschutz und Sicherheit in Firebase</a> · <a href="https://policies.google.com/privacy?hl=de" rel="noopener noreferrer">Datenschutzerklärung von Google</a></p>
 
 <h2>10. Berechtigungen</h2>
@@ -421,7 +441,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <!-- ============================================================== ITALIANO -->
 <section id="it" lang="it">
 <h1>Paws to Bed — Informativa sulla privacy</h1>
-<p class="date">Data di entrata in vigore: 24 novembre 2026</p>
+<p class="date">Data di entrata in vigore: 8 dicembre 2026</p>
 <p><strong>Paws to Bed</strong> (pacchetto Android <code>com.goodapps.pawstobed</code>) è un gioco rompicapo pubblicato da GoodApps Studio («noi»). Questa pagina spiega, in parole semplici, cosa il gioco conserva sul tuo dispositivo, cosa può inviare e quali scelte hai.</p>
 <div class="short">
 <h2>In breve</h2>
@@ -429,20 +449,21 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <li><strong>Nessun account</strong> da creare. I tuoi progressi restano <strong>sul tuo dispositivo</strong>.</li>
 <li>Se hai un profilo <strong>Google Play Giochi</strong>, i traguardi che ottieni nel gioco compaiono anche lì (sezione 7).</li>
 <li>Le statistiche di gioco e i rapporti sugli arresti anomali vanno a Google Firebase <strong>solo se scegli «Sì, volentieri»</strong>.</li>
-<li>Dal livello 35, il gioco può mostrare una pubblicità tra due livelli, mai dopo un livello perso. Le pubblicità sono fornite da Google AdMob, che raccoglie da sé alcuni dati (sezione 5). In Europa, nel Regno Unito e in Svizzera, Google chiede prima il tuo consenso.</li>
+<li>Dal livello 10, il gioco può mostrare una pubblicità tra due livelli, mai dopo un livello perso. Le pubblicità sono fornite da Google AdMob, che raccoglie da sé alcuni dati (sezione 5). In Europa, nel Regno Unito e in Svizzera, Google chiede prima il tuo consenso.</li>
 <li>L’acquisto facoltativo «Senza pubblicità» le toglie per sempre. Il pagamento è gestito da Google Play; non vediamo mai i tuoi dati di pagamento.</li>
 <li>Mai il tuo nome, la tua email o i tuoi contatti. Non vendiamo mai dati.</li>
 </ul>
 </div>
 
 <h2>1. Cosa resta sul tuo dispositivo</h2>
-<p>Il gioco salva i tuoi progressi nella memoria privata dell’app: livello raggiunto, monete, aiuti, vite, la casa dei gatti, missioni del giorno, impostazioni di suoni e musica, e la tua risposta alla domanda sulle statistiche con la sua data (la prova della tua scelta). Non abbiamo un server di gioco e non riceviamo mai questo file. Se il backup di sistema del telefono è attivo, può conservarne una copia nel tuo account Google; noi non vi abbiamo accesso. Disinstallare il gioco o cancellarne i dati elimina tutto. Se usi Google Play Giochi, il gioco conserva i tuoi progressi anche nel tuo account Google Play Giochi, così li ritrovi su un nuovo telefono. Non vi abbiamo accesso; puoi cancellarli dalle impostazioni di Google Play Giochi. Se tocchi il pulsante di invio sulla carta di vittoria di una sfida del giorno appena vinta, il gioco disegna un’immagine di quel mucchio (la sua forma, la data, i cuori rimasti) nella sua memoria privata e apre il menu di condivisione di Android: scegli tu l’app e la persona. L’immagine, una frase e il link alla pagina del gioco vanno solo dove li mandi, mai a noi; se chiudi il menu, non parte nulla.</p>
+<p>Il gioco salva i tuoi progressi nella memoria privata dell’app: livello raggiunto, monete, aiuti, vite, la casa dei gatti, missioni del giorno, impostazioni di suoni e musica, e la tua risposta alla domanda sulle statistiche con la sua data (la prova della tua scelta). Non abbiamo un server di gioco e non riceviamo mai questo file. Se il backup di sistema del telefono è attivo, può conservarne una copia nel tuo account Google; noi non vi abbiamo accesso. Disinstallare il gioco o cancellarne i dati elimina tutto. Se usi Google Play Giochi, il gioco conserva i tuoi progressi anche nel tuo account Google Play Giochi, così li ritrovi su un nuovo telefono. Non vi abbiamo accesso; puoi cancellarli dalle impostazioni di Google Play Giochi. Se tocchi il pulsante di invio sulla carta di vittoria di una sfida del giorno appena vinta, il gioco disegna un’immagine di quel mucchio (la sua forma, la data, i cuori rimasti) nella sua memoria privata e apre il menu di condivisione di Android: scegli tu l’app e la persona. L’immagine, una frase e il link alla pagina del gioco vanno solo dove li mandi, mai a noi; se chiudi il menu, non parte nulla. Dal livello 41, il pulsante di invio nell’angolo del quadro del gattino addormentato, sulla carta della vittoria, funziona allo stesso modo: il gioco ne fa un’immagine o un piccolo filmato (la fine del mucchio, il livello, il numero di gattini, il nome del tuo gatto) nella sua memoria privata e apre il menu di condivisione. Non parte nulla senza il tuo tocco.</p>
 
 <h2>2. Le statistiche, se dici di sì</h2>
 <p>Se accetti, il gioco usa <strong>Google Analytics per Firebase</strong> e <strong>Firebase Crashlytics</strong>:</p>
 <ul>
 <li><strong>Eventi di gioco:</strong> un livello iniziato, vinto o perso (numero, tentativo, durata, aiuti usati, cuori rimasti), un aiuto usato, monete spese, un acquisto (quale articolo e a quale livello, mai il prezzo né la ricevuta).</li>
 <li><strong>Sfida del giorno inviata:</strong> il fatto che hai aperto il menu di condivisione dopo aver vinto la sfida del giorno (il numero del mucchio, i cuori rimasti, il tuo livello), mai a chi la mandi né se l’hai mandata.</li>
+<li><strong>Foto o filmato di un mucchio inviato:</strong> il fatto che hai aperto il menu di condivisione dalla carta della vittoria di un livello dal 41 in poi (il livello, il numero di gattini del mucchio, foto o filmato), mai a chi la mandi né se l’hai mandata.</li>
 <li><strong>Eventi registrati automaticamente da Firebase:</strong> primo avvio, inizio sessione, tempo nell’app, aggiornamento dell’app o del sistema, disinstallazione.</li>
 <li><strong>Informazioni tecniche:</strong> marca e modello del dispositivo, versione di Android, versione dell’app, lingua.</li>
 <li><strong>Identificatori casuali</strong> creati all’installazione (ID istanza, ID di installazione di Crashlytics e Firebase). Cambiano se reinstalli il gioco o ne cancelli i dati.</li>
@@ -463,8 +484,9 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <p>Apri le <strong>Impostazioni</strong> (il pulsante in basso a sinistra nel gioco) e tocca la riga <strong>«Condividi statistiche»</strong>: la domanda si riapre. La tua nuova scelta vale subito, e nel gioco non cambia nulla.</p>
 
 <h2>5. La pubblicità (Google AdMob)</h2>
-<p>Dal livello 35, il gioco può mostrare una pubblicità a schermo intero tra due livelli: mai dopo un livello perso, mai prima del livello 35, e al massimo una ogni pochi minuti. Le pubblicità sono fornite da <strong>Google AdMob</strong> (SDK Google Mobile Ads). Per mostrare le pubblicità, misurarle e prevenire le frodi, questo SDK raccoglie e condivide con Google: il tuo indirizzo IP (che dà una posizione approssimativa), le tue interazioni con le pubblicità (aperture, tocchi, video visti), informazioni diagnostiche sull’app e sull’SDK, e identificatori del dispositivo (l’ID pubblicità e l’ID set di app). Questi dati sono crittografati durante il trasferimento.</p>
+<p>Dal livello 10, il gioco può mostrare una pubblicità a schermo intero tra due livelli: mai dopo un livello perso, mai prima del livello 10, e al massimo una ogni pochi minuti. Le pubblicità sono fornite da <strong>Google AdMob</strong> (SDK Google Mobile Ads). Per mostrare le pubblicità, misurarle e prevenire le frodi, questo SDK raccoglie e condivide con Google: il tuo indirizzo IP (che dà una posizione approssimativa), le tue interazioni con le pubblicità (aperture, tocchi, video visti), informazioni diagnostiche sull’app e sull’SDK, e identificatori del dispositivo (l’ID pubblicità e l’ID set di app). Questi dati sono crittografati durante il trasferimento.</p>
 <p><strong>Nello Spazio economico europeo, nel Regno Unito e in Svizzera</strong>, il modulo di consenso di Google si apre prima di qualsiasi richiesta di pubblicità; scegli tu se le pubblicità possono essere personalizzate. Puoi riaprirlo dalle Impostazioni. <strong>Ovunque</strong>, puoi reimpostare o eliminare il tuo ID pubblicità nelle impostazioni del telefono (Google › Annunci).</p>
+<p>Anche <strong>Unity Ads</strong> (Unity Technologies) può fare offerte per queste stesse pubblicità tramite la mediazione di Google AdMob; quando vince, la sua pubblicità appare nello stesso momento e nello stesso punto. Secondo la sua dichiarazione su Google Play (letta l’8 dicembre 2026), il suo SDK raccoglie e condivide: il tuo indirizzo IP (posizione approssimativa), identificatori personali, identificatori del dispositivo come l’ID pubblicità, dati diagnostici dell’app, le visualizzazioni e i tocchi nelle sue pubblicità (mai durante la partita), il tempo di utilizzo del gioco e la cronologia degli acquisti. Non riceve mai il tuo nome, la tua email o il tuo numero di telefono. Unity Ads usa questi dati per mostrare e misurare le pubblicità e prevenire le frodi, secondo la propria <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener noreferrer">informativa sulla privacy</a>, e li cifra durante il trasferimento. Segue la stessa regola di consenso: in Europa, nel Regno Unito e in Svizzera non viene richiesto nulla prima del modulo di Google e, se rifiuti la pubblicità personalizzata, mostra solo pubblicità non basate sui tuoi interessi.</p>
 <p>Google usa questi dati secondo le proprie norme: <a href="https://policies.google.com/technologies/partner-sites?hl=it" rel="noopener noreferrer">In che modo Google utilizza le informazioni dei siti o delle app che utilizzano i propri servizi</a>.</p>
 
 <h2>6. L’acquisto «Senza pubblicità»</h2>
@@ -482,7 +504,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 </ul>
 
 <h2>9. Chi tratta i dati, e dove</h2>
-<p>Per le statistiche, Google agisce per nostro conto come responsabile del trattamento, secondo le condizioni di Firebase. Per la pubblicità, Google usa i dati anche per scopi propri (sezione 5). I dati possono essere trattati in qualsiasi paese in cui Google ha strutture, con le garanzie previste dalle sue condizioni. Non condividiamo i dati con nessun altro e non li vendiamo mai.</p>
+<p>Per le statistiche, Google agisce per nostro conto come responsabile del trattamento, secondo le condizioni di Firebase. Per la pubblicità, Google usa i dati anche per scopi propri (sezione 5). I dati possono essere trattati in qualsiasi paese in cui Google ha strutture, con le garanzie previste dalle sue condizioni. Oltre a Google, e a Unity Ads per la pubblicità (sezione 5), non condividiamo i dati con nessuno e non li vendiamo mai.</p>
 <p>Per saperne di più: <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Privacy e sicurezza in Firebase</a> · <a href="https://policies.google.com/privacy?hl=it" rel="noopener noreferrer">Norme sulla privacy di Google</a></p>
 
 <h2>10. Autorizzazioni</h2>
@@ -504,7 +526,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <!-- ============================================================== PORTUGUÊS (BRASIL) -->
 <section id="pt-BR" lang="pt-BR">
 <h1>Paws to Bed — Política de privacidade</h1>
-<p class="date">Data de vigência: 24 de novembro de 2026</p>
+<p class="date">Data de vigência: 8 de dezembro de 2026</p>
 <p><strong>Paws to Bed</strong> (pacote Android <code>com.goodapps.pawstobed</code>) é um jogo de quebra-cabeça publicado pela GoodApps Studio (“nós”). Esta página explica, em palavras simples, o que o jogo guarda no seu dispositivo, o que ele pode enviar e quais escolhas você tem.</p>
 <div class="short">
 <h2>Resumo</h2>
@@ -512,20 +534,21 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <li><strong>Sem conta</strong> para criar. Seu progresso fica <strong>no seu dispositivo</strong>.</li>
 <li>Se você tem um perfil no <strong>Google Play Games</strong>, as conquistas que você ganha no jogo também aparecem lá (seção 7).</li>
 <li>As estatísticas de jogo e os relatórios de falhas vão para o Google Firebase <strong>só se você escolher “Sim, claro”</strong>.</li>
-<li>A partir da fase 35, o jogo pode mostrar um anúncio entre duas fases, nunca depois de uma fase perdida. Os anúncios vêm do Google AdMob, que coleta alguns dados por conta própria (seção 5). Na Europa, no Reino Unido e na Suíça, o Google pede seu consentimento antes.</li>
+<li>A partir da fase 10, o jogo pode mostrar um anúncio entre duas fases, nunca depois de uma fase perdida. Os anúncios vêm do Google AdMob, que coleta alguns dados por conta própria (seção 5). Na Europa, no Reino Unido e na Suíça, o Google pede seu consentimento antes.</li>
 <li>A compra opcional “Sem anúncios” remove esses anúncios de vez. O pagamento é feito pelo Google Play; nunca vemos seus dados de pagamento.</li>
 <li>Nunca seu nome, seu e-mail ou seus contatos. Nunca vendemos dados.</li>
 </ul>
 </div>
 
 <h2>1. O que fica no seu dispositivo</h2>
-<p>O jogo salva seu progresso no armazenamento privado do app: fase alcançada, moedas, ajudas, vidas, a casa dos gatos, missões do dia, ajustes de som e música, e sua resposta à pergunta das estatísticas com a data (o registro da sua escolha). Não temos servidor de jogo e nunca recebemos esse arquivo. Se o backup do sistema do celular estiver ativado, ele pode guardar uma cópia na sua própria conta Google; não temos acesso a ela. Desinstalar o jogo ou limpar seus dados apaga tudo. Se você usa o Google Play Games, o jogo também guarda seu progresso na sua conta do Google Play Games, para que ele volte em um celular novo. Não temos acesso a ele; você pode apagá-lo nas configurações do Google Play Games. Se você tocar no botão de enviar no cartão de vitória de um desafio do dia que acabou de vencer, o jogo desenha uma imagem dessa pilha (o formato, a data, os corações restantes) no armazenamento privado dele e abre o menu de compartilhamento do Android: você escolhe o app e a pessoa. A imagem, uma frase e o link da página do jogo só vão para onde você enviar, nunca para nós; se você fechar o menu, nada sai.</p>
+<p>O jogo salva seu progresso no armazenamento privado do app: fase alcançada, moedas, ajudas, vidas, a casa dos gatos, missões do dia, ajustes de som e música, e sua resposta à pergunta das estatísticas com a data (o registro da sua escolha). Não temos servidor de jogo e nunca recebemos esse arquivo. Se o backup do sistema do celular estiver ativado, ele pode guardar uma cópia na sua própria conta Google; não temos acesso a ela. Desinstalar o jogo ou limpar seus dados apaga tudo. Se você usa o Google Play Games, o jogo também guarda seu progresso na sua conta do Google Play Games, para que ele volte em um celular novo. Não temos acesso a ele; você pode apagá-lo nas configurações do Google Play Games. Se você tocar no botão de enviar no cartão de vitória de um desafio do dia que acabou de vencer, o jogo desenha uma imagem dessa pilha (o formato, a data, os corações restantes) no armazenamento privado dele e abre o menu de compartilhamento do Android: você escolhe o app e a pessoa. A imagem, uma frase e o link da página do jogo só vão para onde você enviar, nunca para nós; se você fechar o menu, nada sai. A partir do nível 41, o botão de enviar no canto do quadro do gatinho dormindo, no cartão de vitória, funciona do mesmo jeito: o jogo faz desse quadro uma imagem ou um pequeno vídeo (o fim da pilha, o nível, o número de gatinhos, o nome do seu gato) no armazenamento privado dele e abre o menu de compartilhamento. Nada sai sem o seu toque.</p>
 
 <h2>2. As estatísticas, se você disser sim</h2>
 <p>Se você aceitar, o jogo usa o <strong>Google Analytics para Firebase</strong> e o <strong>Firebase Crashlytics</strong>:</p>
 <ul>
 <li><strong>Eventos do jogo:</strong> uma fase iniciada, vencida ou perdida (número, tentativa, duração, ajudas usadas, corações restantes), uma ajuda usada, moedas gastas, uma compra (qual item e em qual fase, nunca o preço nem o recibo).</li>
 <li><strong>Desafio do dia enviado:</strong> o fato de você ter aberto o menu de compartilhamento depois de vencer o desafio do dia (o número da pilha, os corações restantes, sua fase), nunca para quem você enviou nem se enviou.</li>
+<li><strong>Foto ou vídeo de uma pilha enviado:</strong> o fato de você ter aberto o menu de compartilhamento no cartão de vitória de um nível a partir do 41 (o nível, o número de gatinhos da pilha, foto ou vídeo), nunca para quem você enviou nem se enviou.</li>
 <li><strong>Eventos registrados automaticamente pelo Firebase:</strong> primeira abertura, início de sessão, tempo no app, atualização do app ou do sistema, desinstalação.</li>
 <li><strong>Informações técnicas:</strong> marca e modelo do aparelho, versão do Android, versão do app, idioma.</li>
 <li><strong>Identificadores aleatórios</strong> criados na instalação (ID da instância, IDs de instalação do Crashlytics e do Firebase). Eles mudam se você reinstalar o jogo ou limpar seus dados.</li>
@@ -546,8 +569,9 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <p>Abra as <strong>Configurações</strong> (o botão no canto inferior esquerdo do jogo) e toque na linha <strong>“Compartilhar estatísticas”</strong>: a pergunta abre de novo. Sua nova escolha vale na hora, e nada muda no jogo.</p>
 
 <h2>5. Os anúncios (Google AdMob)</h2>
-<p>A partir da fase 35, o jogo pode mostrar um anúncio em tela cheia entre duas fases: nunca depois de uma fase perdida, nunca antes da fase 35, e no máximo um a cada poucos minutos. Os anúncios são servidos pelo <strong>Google AdMob</strong> (SDK Google Mobile Ads). Para exibir anúncios, medi-los e evitar fraudes, esse SDK coleta e compartilha com o Google: seu endereço IP (que dá uma localização aproximada), suas interações com os anúncios (aberturas, toques, vídeos vistos), informações de diagnóstico do app e do SDK, e identificadores do aparelho (o ID de publicidade e o ID do conjunto de apps). Esses dados são criptografados em trânsito.</p>
+<p>A partir da fase 10, o jogo pode mostrar um anúncio em tela cheia entre duas fases: nunca depois de uma fase perdida, nunca antes da fase 10, e no máximo um a cada poucos minutos. Os anúncios são servidos pelo <strong>Google AdMob</strong> (SDK Google Mobile Ads). Para exibir anúncios, medi-los e evitar fraudes, esse SDK coleta e compartilha com o Google: seu endereço IP (que dá uma localização aproximada), suas interações com os anúncios (aberturas, toques, vídeos vistos), informações de diagnóstico do app e do SDK, e identificadores do aparelho (o ID de publicidade e o ID do conjunto de apps). Esses dados são criptografados em trânsito.</p>
 <p><strong>No Espaço Econômico Europeu, no Reino Unido e na Suíça</strong>, o formulário de consentimento do Google abre antes de qualquer pedido de anúncio; você escolhe se os anúncios podem ser personalizados. Você pode reabri-lo nas Configurações. <strong>Em qualquer lugar</strong>, você pode redefinir ou excluir seu ID de publicidade nas configurações do celular (Google › Anúncios).</p>
+<p>O <strong>Unity Ads</strong> (Unity Technologies) também pode dar lances nesses mesmos anúncios pela mediação do Google AdMob; quando vence, o anúncio dele aparece no mesmo momento e no mesmo lugar. Segundo a própria declaração dele no Google Play (lida em 8 de dezembro de 2026), o SDK coleta e compartilha: seu endereço IP (localização aproximada), identificadores pessoais, identificadores do dispositivo como o ID de publicidade, diagnósticos do app, suas visualizações e toques dentro dos anúncios dele (nunca durante a partida), o tempo de uso do jogo e o histórico de compras. Ele nunca recebe seu nome, seu e-mail nem seu número de telefone. O Unity Ads usa esses dados para exibir e medir anúncios e prevenir fraudes, segundo a própria <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener noreferrer">política de privacidade</a>, e os criptografa em trânsito. Ele segue a mesma regra de consentimento: na Europa, no Reino Unido e na Suíça nada é pedido antes do formulário do Google e, se você recusar anúncios personalizados, ele só mostra anúncios que não se baseiam nos seus interesses.</p>
 <p>O Google usa esses dados segundo as próprias regras: <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR" rel="noopener noreferrer">Como o Google usa informações de sites ou apps que utilizam nossos serviços</a>.</p>
 
 <h2>6. A compra “Sem anúncios”</h2>
@@ -565,7 +589,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 </ul>
 
 <h2>9. Quem trata os dados, e onde</h2>
-<p>Para as estatísticas, o Google age em nosso nome, como operador, segundo os termos do Firebase. Para os anúncios, o Google também usa os dados para fins próprios (seção 5). Os dados podem ser tratados em qualquer país onde o Google tenha instalações, com as garantias previstas em seus termos. Não compartilhamos os dados com mais ninguém e nunca os vendemos.</p>
+<p>Para as estatísticas, o Google age em nosso nome, como operador, segundo os termos do Firebase. Para os anúncios, o Google também usa os dados para fins próprios (seção 5). Os dados podem ser tratados em qualquer país onde o Google tenha instalações, com as garantias previstas em seus termos. Além do Google, e do Unity Ads para os anúncios (seção 5), não compartilhamos os dados com ninguém e nunca os vendemos.</p>
 <p>Saiba mais: <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Privacidade e segurança no Firebase</a> · <a href="https://policies.google.com/privacy?hl=pt-BR" rel="noopener noreferrer">Política de Privacidade do Google</a></p>
 
 <h2>10. Permissões</h2>
@@ -587,7 +611,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <!-- ============================================================== 日本語 -->
 <section id="ja" lang="ja">
 <h1>Paws to Bed — プライバシーポリシー</h1>
-<p class="date">発効日：2026年11月24日</p>
+<p class="date">発効日：2026年12月8日</p>
 <p><strong>Paws to Bed</strong>（Android パッケージ <code>com.goodapps.pawstobed</code>）は、GoodApps Studio（以下「当方」）が配信するパズルゲームです。このページでは、ゲームが端末に保存するもの、送信することがあるもの、そしてあなたが選べることを、わかりやすく説明します。</p>
 <div class="short">
 <h2>要点</h2>
@@ -595,20 +619,21 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <li><strong>アカウント作成は不要</strong>です。進行状況は<strong>あなたの端末の中</strong>に残ります。</li>
 <li><strong>Google Play ゲーム</strong>のプロフィールをお持ちなら、ゲームで獲得した実績がそこにも表示されます（第7項）。</li>
 <li>プレイ統計とクラッシュレポートが Google Firebase に送られるのは、<strong>「はい、いいですよ」を選んだときだけ</strong>です。</li>
-<li>レベル35以降、レベルとレベルの間に広告が表示されることがあります。失敗したレベルの後には表示しません。広告は Google AdMob が配信し、AdMob 自身が一部のデータを収集します（第5項）。欧州、英国、スイスでは、Google がまずあなたの同意を求めます。</li>
+<li>レベル10以降、レベルとレベルの間に広告が表示されることがあります。失敗したレベルの後には表示しません。広告は Google AdMob が配信し、AdMob 自身が一部のデータを収集します（第5項）。欧州、英国、スイスでは、Google がまずあなたの同意を求めます。</li>
 <li>任意の購入「広告なし」で、これらの広告はずっと表示されなくなります。支払いは Google Play が処理し、当方が支払い情報を見ることはありません。</li>
 <li>名前、メールアドレス、連絡先は一切収集しません。データを販売することもありません。</li>
 </ul>
 </div>
 
 <h2>1. 端末に残るもの</h2>
-<p>ゲームは進行状況をアプリ専用の保存領域に保存します：到達したレベル、コイン、お助けアイテム、ライフ、ねこのおうち、今日のクエスト、サウンドと音楽の設定、そして統計の質問へのあなたの回答とその日付（選択の記録）です。当方にはゲームサーバーがなく、このファイルを受け取ることはありません。スマートフォンのシステムバックアップがオンの場合、あなた自身の Google アカウントにコピーが保存されることがありますが、当方はアクセスできません。ゲームをアンインストールするか、データを消去すると、すべて削除されます。Google Play ゲームをお使いの場合、進行状況はあなたの Google Play ゲーム アカウントにも保存され、新しいスマートフォンでも続きから遊べます。私たちはこのデータにアクセスできません。Google Play ゲームの設定から削除できます。今日のチャレンジをクリアした画面で送るボタンをタップすると、ゲームはその山の画像（形、日付、残りのハート）を端末内の専用の保存場所に作り、Android の共有メニューを開きます。送るアプリと相手はあなたが選びます。画像と一文、ゲームのストアページへのリンクは、あなたが送った先にだけ届き、私たちには届きません。メニューを閉じれば何も送られません。</p>
+<p>ゲームは進行状況をアプリ専用の保存領域に保存します：到達したレベル、コイン、お助けアイテム、ライフ、ねこのおうち、今日のクエスト、サウンドと音楽の設定、そして統計の質問へのあなたの回答とその日付（選択の記録）です。当方にはゲームサーバーがなく、このファイルを受け取ることはありません。スマートフォンのシステムバックアップがオンの場合、あなた自身の Google アカウントにコピーが保存されることがありますが、当方はアクセスできません。ゲームをアンインストールするか、データを消去すると、すべて削除されます。Google Play ゲームをお使いの場合、進行状況はあなたの Google Play ゲーム アカウントにも保存され、新しいスマートフォンでも続きから遊べます。私たちはこのデータにアクセスできません。Google Play ゲームの設定から削除できます。今日のチャレンジをクリアした画面で送るボタンをタップすると、ゲームはその山の画像（形、日付、残りのハート）を端末内の専用の保存場所に作り、Android の共有メニューを開きます。送るアプリと相手はあなたが選びます。画像と一文、ゲームのストアページへのリンクは、あなたが送った先にだけ届き、私たちには届きません。メニューを閉じれば何も送られません。レベル41からは、クリア画面で眠る子ねこの絵の角にある送信ボタンも同じです。ゲームがその絵から画像か短い動画（山の最後、レベル、子ねこの数、あなたの猫の名前）を作り、共有メニューを開きます。あなたがタップしない限り何も送られません。</p>
 
 <h2>2. 「はい」を選んだ場合の統計</h2>
 <p>同意すると、ゲームは <strong>Google Analytics for Firebase</strong> と <strong>Firebase Crashlytics</strong> を使います：</p>
 <ul>
 <li><strong>ゲーム内のイベント：</strong>レベルの開始・クリア・失敗（レベル番号、挑戦回数、所要時間、使ったお助け、残りのハート）、お助けの使用、コインの消費、購入（どの商品をどのレベルで。価格やレシートは送りません）。</li>
 <li><strong>今日のチャレンジの送信：</strong>今日のチャレンジをクリアしたあとに共有メニューを開いたこと（山の番号、残りのハート、あなたのレベル）。誰に送ったか、実際に送ったかは分かりません。</li>
+<li><strong>山の写真・動画の送信：</strong>レベル41以降のクリア画面から共有メニューを開いたこと（レベル、山の子ねこの数、写真か動画か）。誰に送ったか、実際に送ったかは分かりません。</li>
 <li><strong>Firebase が自動で記録するイベント：</strong>初回起動、セッション開始、アプリの利用時間、アプリやシステムの更新、アンインストール。</li>
 <li><strong>技術情報：</strong>端末のメーカーと機種、Android のバージョン、アプリのバージョン、言語。</li>
 <li><strong>ランダムな識別子：</strong>インストール時に作られるもの（アプリインスタンス ID、Crashlytics と Firebase のインストール ID）。ゲームを再インストールするかデータを消去すると変わります。</li>
@@ -629,8 +654,9 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <p><strong>設定</strong>（ゲーム画面の左下のボタン）を開き、<strong>「統計を共有」</strong>の行をタップすると、質問がもう一度開きます。新しい選択はすぐに反映され、どちらを選んでもゲームの内容は変わりません。</p>
 
 <h2>5. 広告（Google AdMob）</h2>
-<p>レベル35以降、レベルとレベルの間に全画面広告が表示されることがあります。失敗したレベルの後やレベル35より前には表示せず、表示は数分に1回までです。広告は <strong>Google AdMob</strong>（Google Mobile Ads SDK）が配信します。広告の表示、効果測定、不正防止のため、この SDK は次の情報を収集し、Google と共有します：IP アドレス（おおよその位置がわかります）、広告への操作（表示、タップ、動画の視聴）、アプリと SDK の診断情報、端末の識別子（広告 ID とアプリセット ID）。これらのデータは送信時に暗号化されます。</p>
+<p>レベル10以降、レベルとレベルの間に全画面広告が表示されることがあります。失敗したレベルの後やレベル10より前には表示せず、表示は数分に1回までです。広告は <strong>Google AdMob</strong>（Google Mobile Ads SDK）が配信します。広告の表示、効果測定、不正防止のため、この SDK は次の情報を収集し、Google と共有します：IP アドレス（おおよその位置がわかります）、広告への操作（表示、タップ、動画の視聴）、アプリと SDK の診断情報、端末の識別子（広告 ID とアプリセット ID）。これらのデータは送信時に暗号化されます。</p>
 <p><strong>欧州経済領域、英国、スイスでは</strong>、広告をリクエストする前に Google の同意フォームが開き、広告のパーソナライズを許可するかどうかを選べます。設定からもう一度開くこともできます。<strong>どの地域でも</strong>、スマートフォンの設定（Google › 広告）で広告 ID をリセットまたは削除できます。</p>
+<p><strong>Unity Ads</strong>（Unity Technologies）も、Google AdMob のメディエーションを通じて同じ広告枠に入札できます。落札した場合、その広告が同じタイミング、同じ場所に表示されます。Unity Ads 自身の Google Play 向け申告（2026年12月8日に確認）によると、その SDK は次の情報を収集し、共有します：IP アドレス（おおよその位置情報）、個人識別子、広告 ID などのデバイス識別子、アプリの診断情報、同社の広告内での表示とタップ（プレイ中は対象外）、ゲームの利用時間、購入履歴。お名前、メールアドレス、電話番号を受け取ることはありません。Unity Ads はこれらのデータを、同社の<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener noreferrer">プライバシーポリシー</a>に基づき、広告の表示と効果測定、不正防止のために利用し、送信時に暗号化します。同意のルールも同じです：欧州、英国、スイスでは Google のフォームより前に広告をリクエストすることはなく、パーソナライズ広告を拒否した場合は、興味・関心に基づかない広告のみを表示します。</p>
 <p>Google はこれらのデータを独自のポリシーに基づいて利用します：<a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noopener noreferrer">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>。</p>
 
 <h2>6. 購入「広告なし」</h2>
@@ -648,7 +674,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 </ul>
 
 <h2>9. データを処理する者と場所</h2>
-<p>統計については、Google が Firebase の規約に基づき、当方に代わって処理者として処理します。広告については、Google は自らの目的のためにもデータを利用します（第5項）。データは、Google の規約に定める保護措置のもと、Google が施設を持つどの国でも処理される可能性があります。当方がデータをほかの誰かと共有したり、販売したりすることはありません。</p>
+<p>統計については、Google が Firebase の規約に基づき、当方に代わって処理者として処理します。広告については、Google は自らの目的のためにもデータを利用します（第5項）。データは、Google の規約に定める保護措置のもと、Google が施設を持つどの国でも処理される可能性があります。Google と、広告については Unity Ads（第5項）を除き、当方がデータを誰かと共有したり、販売したりすることはありません。</p>
 <p>詳しくは：<a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Firebase のプライバシーとセキュリティ</a> · <a href="https://policies.google.com/privacy?hl=ja" rel="noopener noreferrer">Google プライバシー ポリシー</a></p>
 
 <h2>10. 権限</h2>
