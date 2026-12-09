@@ -1,50 +1,4 @@
 <!DOCTYPE html>
-<!--
-  Paws to Bed : politique de confidentialité, 7 langues (en, fr, es, de, it, pt-BR, ja). Date d'effet : 2026-12-09 (cons12, oui du fondateur le 9 déc. : hors Europe, statistiques actives d'office, refus dans les Réglages ; en France, avant la réponse, le compteur anonyme du début (§3 bis), repris d'Acorn Crew vrai01 ; §2, §3, §8, §9 et l'essentiel de chaque langue) ; avant, 2026-12-08 (carte 170, fr145 : Unity Ads enchérit par la médiation d'AdMob, section 5 de chaque langue, et la première pub au niveau 10, plus 35 ; avant, 2026-11-24 pour mon03 : Firebase Remote Config, section 2 ; avant, 2026-11-23 pour le défi du jour envoyé à un ami, 2026-11-13 pour Google Play Jeux, section 7).
-  Reprise de celle d'Acorn Crew (sa page, sa forme, son script de langue) ; vraie pour le build du test fermé, celui qui
-  porte Firebase, la pub et l'achat No Ads (docs/PLAY-CONSOLE.md). Une page statique : ni police, ni script, ni image
-  venus d'ailleurs ; aucun traceur. Le petit script en bas choisit la langue (?lang=xx, sinon #xx, sinon la langue du
-  téléphone, sinon en) ; sans script, les 7 langues s'affichent.
-
-  CE QUE LA PAGE DÉCLARE, ET D'OÙ ÇA VIENT (dépôt Paws to Bed) :
-  - Sauvegarde locale, sans compte ni serveur : Assets/Scripts/View/Saves.cs, Assets/Scripts/Core/Save.cs (ligne
-    « consent <réponse> <jour> »).
-  - La partie dans le nuage (fr82, 22 nov.) : une copie de save.txt dans les Jeux sauvegardés du compte Google Play Jeux du
-    joueur, s'il y est reconnu (Assets/Scripts/View/PlayJeux.Nuage.cs, docs/PLAY-JEUX.md « La partie dans le nuage ») ;
-    une phrase à la fin du §1 de chaque langue.
-  - Firebase Analytics + Crashlytics, après « oui » seulement : docs/ANALYTICS.md §1-§3 (événements level_start,
-    level_win, level_fail, help_use, coins_spend, purchase ; clés Crashlytics level et screen) ; démarrage coupé, ni
-    identifiant publicitaire ni Android ID : Assets/Plugins/Android/PawsMesure.androidlib/AndroidManifest.xml.
-  - Où changer d'avis : Réglages (bouton en bas à gauche, dès le niveau 4) → « Partager les stats » (docs/ANALYTICS.md §2, §5).
-    Les libellés des autres langues suivent la carte des 7 langues : à relire quand elle est dans main.
-  - Pubs : BRIEF (zéro pub avant le niveau 10 (Balance.InterstitialFromLevel), jamais après un échec, au plus une toutes les 3 minutes), No Ads 1,99 €.
-  - Google Play Jeux (section 7, mission fr23) : docs/PLAY-JEUX.md ; données du SDK lues le 2026-11-12 sur
-    https://developer.android.com/games/pgs/data-collection (identité de joueur, analyse, diagnostic, HTTPS).
-  - Le défi du jour envoyé à un ami (fr85, 23 nov.) : Assets/Scripts/View/GameView.Partage.cs, Partage.cs, l'image dans
-    le sous-dossier « partage » du cache privé (Assets/Plugins/Android/PawsPartage.androidlib), la feuille de partage
-    d'Android, l'événement daily_share (docs/ANALYTICS.md) ; une phrase à la fin du §1 et une puce au §2 de chaque langue.
-  - La photo d'un grand tas envoyée (fr112, 30 nov.) : Assets/Scripts/View/GameView.PartageTas.cs, la même feuille de
-    partage, l'événement tas_share (docs/ANALYTICS.md) ; une phrase à la fin du §1 et une puce au §2 de chaque langue.
-  - Le film de 5 s d'un grand tas (fr113, 30 nov.) : Assets/Scripts/View/GameView.Film.cs, Film.cs, PawsFilm.java, le mp4
-    dans le même sous-dossier « partage » ; la phrase du §1 dit « une image ou un petit film », la puce du §2 « photo ou film ».
-  - Contact : celui d'Acorn Crew et de Dev Idle (sylvain69740@gmail.com).
-
-  PAGES OFFICIELLES (lues le 2026-11-12, ou par Acorn Crew le 2026-11-06) :
-  - Google Mobile Ads, divulgation Play : https://developers.google.com/admob/android/privacy/play-data-disclosure
-    (IP address, User product interactions, Diagnostic information, Device and Account identifiers : ad ID, app set ID ;
-    « collected and shared automatically », « for advertising, analytics, and fraud prevention purposes », TLS).
-  - Unity Ads (carte 170, fr145), relu le 2026-12-08 : déclaration Play du SDK,
-    https://docs.unity.com/en-us/grow/ads/privacy/google-data-safety (« Last updated 14 days ago ») : collectées ET
-    partagées, requises, non éphémères : position approximative ; identifiants personnels (« App functionality ») ;
-    historique d'achats (pub, analyse) ; pages vues et taps « during the ad experience in the ad itself, not during
-    gameplay » ; autres actions dans l'appli (« app usage times to measure user retention ») ; diagnostics ; appareil ou
-    autres ID. Non collectés : position précise, nom, e-mail, plantages. Chiffré en transit, suppression possible.
-    Politique : https://unity.com/legal/game-player-and-app-user-privacy-policy. Refus : seules des pubs contextuelles
-    (signal du formulaire de Google, comme chez Acorn Crew, fr92). SDK 4.20.1, adaptateur AdMob 4.20.1.0.
-  - Firebase : https://firebase.google.com/support/privacy ; https://firebase.google.com/docs/android/play-data-disclosure
-  - Analytics : conservation https://support.google.com/analytics/answer/7667196 (2 mois) ; IP
-    https://support.google.com/analytics/answer/12017362.
--->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -98,7 +52,6 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 </header>
 <main>
 
-<!-- ============================================================== ENGLISH -->
 <section id="en" lang="en">
 <h1>Paws to Bed — Privacy Policy</h1>
 <p class="date">Effective date: December 9, 2026</p>
@@ -193,10 +146,9 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <p>If this policy changes, we will update this page and the date at the top.</p>
 
 <h2>Contact</h2>
-<p>GoodApps Studio — <a href="mailto:sylvain69740@gmail.com">sylvain69740@gmail.com</a></p>
+<p>GoodApps Studio — <a href="mailto:crescoapps@gmail.com">crescoapps@gmail.com</a></p>
 </section>
 
-<!-- ============================================================== FRANÇAIS -->
 <section id="fr" lang="fr">
 <h1>Paws to Bed — Politique de confidentialité</h1>
 <p class="date">Date d’effet : 9 décembre 2026</p>
@@ -291,10 +243,9 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <p>Si cette politique change, nous mettrons à jour cette page et la date en haut.</p>
 
 <h2>Contact</h2>
-<p>GoodApps Studio — <a href="mailto:sylvain69740@gmail.com">sylvain69740@gmail.com</a></p>
+<p>GoodApps Studio — <a href="mailto:crescoapps@gmail.com">crescoapps@gmail.com</a></p>
 </section>
 
-<!-- ============================================================== ESPAÑOL -->
 <section id="es" lang="es">
 <h1>Paws to Bed — Política de privacidad</h1>
 <p class="date">Fecha de entrada en vigor: 9 de diciembre de 2026</p>
@@ -389,10 +340,9 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <p>Si esta política cambia, actualizaremos esta página y la fecha de arriba.</p>
 
 <h2>Contacto</h2>
-<p>GoodApps Studio — <a href="mailto:sylvain69740@gmail.com">sylvain69740@gmail.com</a></p>
+<p>GoodApps Studio — <a href="mailto:crescoapps@gmail.com">crescoapps@gmail.com</a></p>
 </section>
 
-<!-- ============================================================== DEUTSCH -->
 <section id="de" lang="de">
 <h1>Paws to Bed — Datenschutzerklärung</h1>
 <p class="date">Gültig ab: 9. Dezember 2026</p>
@@ -487,10 +437,9 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <p>Ändert sich diese Erklärung, aktualisieren wir diese Seite und das Datum oben.</p>
 
 <h2>Kontakt</h2>
-<p>GoodApps Studio — <a href="mailto:sylvain69740@gmail.com">sylvain69740@gmail.com</a></p>
+<p>GoodApps Studio — <a href="mailto:crescoapps@gmail.com">crescoapps@gmail.com</a></p>
 </section>
 
-<!-- ============================================================== ITALIANO -->
 <section id="it" lang="it">
 <h1>Paws to Bed — Informativa sulla privacy</h1>
 <p class="date">Data di entrata in vigore: 9 dicembre 2026</p>
@@ -585,10 +534,9 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <p>Se questa informativa cambia, aggiorneremo questa pagina e la data in alto.</p>
 
 <h2>Contatti</h2>
-<p>GoodApps Studio — <a href="mailto:sylvain69740@gmail.com">sylvain69740@gmail.com</a></p>
+<p>GoodApps Studio — <a href="mailto:crescoapps@gmail.com">crescoapps@gmail.com</a></p>
 </section>
 
-<!-- ============================================================== PORTUGUÊS (BRASIL) -->
 <section id="pt-BR" lang="pt-BR">
 <h1>Paws to Bed — Política de privacidade</h1>
 <p class="date">Data de vigência: 9 de dezembro de 2026</p>
@@ -683,10 +631,9 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <p>Se esta política mudar, atualizaremos esta página e a data no topo.</p>
 
 <h2>Contato</h2>
-<p>GoodApps Studio — <a href="mailto:sylvain69740@gmail.com">sylvain69740@gmail.com</a></p>
+<p>GoodApps Studio — <a href="mailto:crescoapps@gmail.com">crescoapps@gmail.com</a></p>
 </section>
 
-<!-- ============================================================== 日本語 -->
 <section id="ja" lang="ja">
 <h1>Paws to Bed — プライバシーポリシー</h1>
 <p class="date">発効日：2026年12月9日</p>
@@ -781,7 +728,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <p>このポリシーを変更する場合は、このページと上部の日付を更新します。</p>
 
 <h2>お問い合わせ</h2>
-<p>GoodApps Studio — <a href="mailto:sylvain69740@gmail.com">sylvain69740@gmail.com</a></p>
+<p>GoodApps Studio — <a href="mailto:crescoapps@gmail.com">crescoapps@gmail.com</a></p>
 </section>
 
 </main>
