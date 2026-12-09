@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!--
-  Paws to Bed : politique de confidentialité, 7 langues (en, fr, es, de, it, pt-BR, ja). Date d'effet : 2026-12-08 (carte 170, fr145 : Unity Ads enchérit par la médiation d'AdMob, section 5 de chaque langue, et la première pub au niveau 10, plus 35 ; avant, 2026-11-24 pour mon03 : Firebase Remote Config, section 2 ; avant, 2026-11-23 pour le défi du jour envoyé à un ami, 2026-11-13 pour Google Play Jeux, section 7).
+  Paws to Bed : politique de confidentialité, 7 langues (en, fr, es, de, it, pt-BR, ja). Date d'effet : 2026-12-09 (cons12, oui du fondateur le 9 déc. : hors Europe, statistiques actives d'office, refus dans les Réglages ; en France, avant la réponse, le compteur anonyme du début (§3 bis), repris d'Acorn Crew vrai01 ; §2, §3, §8, §9 et l'essentiel de chaque langue) ; avant, 2026-12-08 (carte 170, fr145 : Unity Ads enchérit par la médiation d'AdMob, section 5 de chaque langue, et la première pub au niveau 10, plus 35 ; avant, 2026-11-24 pour mon03 : Firebase Remote Config, section 2 ; avant, 2026-11-23 pour le défi du jour envoyé à un ami, 2026-11-13 pour Google Play Jeux, section 7).
   Reprise de celle d'Acorn Crew (sa page, sa forme, son script de langue) ; vraie pour le build du test fermé, celui qui
   porte Firebase, la pub et l'achat No Ads (docs/PLAY-CONSOLE.md). Une page statique : ni police, ni script, ni image
   venus d'ailleurs ; aucun traceur. Le petit script en bas choisit la langue (?lang=xx, sinon #xx, sinon la langue du
@@ -51,7 +51,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="Paws to Bed privacy policy: no account, local save, statistics only with your consent, ads from level 10.">
+<meta name="description" content="Paws to Bed privacy policy: no account, local save, statistics only with your consent in Europe, anonymous counts in France, ads from level 10.">
 <title>Paws to Bed — Privacy Policy · Politique de confidentialité</title>
 <style>
 :root{color-scheme:light dark;--bg:#f6f4fc;--fg:#2c2748;--mute:#6c6690;--accent:#5b4fb8;--line:#ddd8f0;--chip:#fff}
@@ -101,14 +101,15 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <!-- ============================================================== ENGLISH -->
 <section id="en" lang="en">
 <h1>Paws to Bed — Privacy Policy</h1>
-<p class="date">Effective date: December 8, 2026</p>
+<p class="date">Effective date: December 9, 2026</p>
 <p><strong>Paws to Bed</strong> (Android package <code>com.goodapps.pawstobed</code>) is a puzzle game published by GoodApps Studio (“we”). This page explains, in plain words, what the game keeps on your device, what it can send, and the choices you have.</p>
 <div class="short">
 <h2>In short</h2>
 <ul>
 <li><strong>No account</strong> to create. Your progress stays <strong>on your device</strong>.</li>
 <li>If you have a <strong>Google Play Games</strong> profile, the achievements you earn in the game also appear there (section 7).</li>
-<li>Gameplay statistics and crash reports go to Google Firebase <strong>only if you choose “Yes, happy to”</strong>.</li>
+<li>In the European Economic Area, the UK and Switzerland, gameplay statistics and crash reports go to Google Firebase <strong>only if you choose “Yes, happy to”</strong>. Everywhere else they are on from the start, and you can turn them off at any time in Settings, <strong>“Share stats”</strong>.</li>
+<li>In France, before you answer, the game also sends <strong>anonymous counts</strong> with no identifier (section 3b).</li>
 <li>From level 10, the game may show an ad between two levels, never after a failed level. Ads are served by Google AdMob, which collects some data on its own (section 5). In Europe, the UK and Switzerland, Google asks for your consent first.</li>
 <li>The optional “No Ads” purchase removes those ads for good. Payment is handled by Google Play; we never see your payment details.</li>
 <li>Never your name, email or contacts. We never sell data.</li>
@@ -118,7 +119,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <h2>1. What stays on your device</h2>
 <p>The game saves your progress in the app’s private storage: level reached, coins, helps, lives, the cats’ house, daily quests, sound and music settings, and your answer to the statistics question with the date you gave it (the record of your choice). We have no game server and never receive this file. If your phone’s system backup is on, it may keep a copy in your own Google account; we have no access to it. Uninstalling the game or clearing its data deletes everything. If you use Google Play Games, the game also keeps your progress in your Google Play Games account, so it comes back on a new phone. We have no access to it; you can delete it from the Google Play Games settings. If you tap the send button on the win card of a daily challenge you have just won, the game draws a picture of that pile (its shape, the date, your hearts left) in its private storage and opens Android’s share sheet: you choose the app and the person. The picture, a sentence and a link to the game’s store page go only where you send them, never to us; nothing leaves if you close the sheet. From level 41, the send button in the corner of the sleeping kitten’s picture on the win card works the same way: the game makes an image or a short film of that picture (the end of the pile, the level, the number of kittens, your cat’s name) in its private storage and opens the share sheet. Nothing leaves without your tap.</p>
 
-<h2>2. Statistics, if you say yes</h2>
+<h2>2. Statistics (Google Firebase)</h2>
 <p>If you agree, the game uses <strong>Google Analytics for Firebase</strong> and <strong>Firebase Crashlytics</strong>:</p>
 <ul>
 <li><strong>Game events:</strong> a level started, won or failed (level number, attempt, duration, helps used, hearts left), a help used, coins spent, a purchase made (which item and at which level, never the price or the receipt).</li>
@@ -129,15 +130,25 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <li><strong>Random identifiers</strong> created at installation (app instance ID, Crashlytics and Firebase installation IDs). They change if you reinstall the game or clear its data.</li>
 <li><strong>Approximate location:</strong> country and region, estimated by Google from your IP address. For users in the EU, the UK and Switzerland, Google Analytics does not log or store the IP address.</li>
 <li><strong>Crash reports:</strong> the technical trace of the crash, the device and app state at that moment, and the level and screen you were on.</li>
-<li><strong>Game settings:</strong> the game asks <strong>Firebase Remote Config</strong> for the numbers we adjust from a distance (how often an ad shows between levels, the coins and helps you win). It sends the Firebase installation ID above and receives these numbers. We may give two groups of players slightly different numbers to compare them. Without your yes, the game keeps the numbers built into it.</li>
+<li><strong>Game settings:</strong> the game asks <strong>Firebase Remote Config</strong> for the numbers we adjust from a distance (how often an ad shows between levels, the coins and helps you win). It sends the Firebase installation ID above and receives these numbers. We may give two groups of players slightly different numbers to compare them. With statistics off, the game keeps the numbers built into it.</li>
 </ul>
-<p><strong>Why:</strong> to fix crashes, to tune how hard the levels are, and to see what players enjoy. Firebase collects no advertising ID, and these statistics are not used for advertising. <strong>Legal basis:</strong> your consent (Article 6(1)(a) GDPR).</p>
+<p><strong>Why:</strong> to fix crashes, to tune how hard the levels are, and to see what players enjoy. Firebase collects no advertising ID, and these statistics are not used for advertising. <strong>Legal basis:</strong> your consent in Europe, the UK and Switzerland (Article 6(1)(a) GDPR); elsewhere, our interest in fixing crashes and improving the game, which you can refuse at any time in Settings.</p>
 
 <h2>3. Before you answer, and after “No thanks”</h2>
 <ul>
-<li>The game starts with all statistics switched off. Until you answer, nothing is sent; events from the current session wait in memory only and are discarded unless you say yes during that session. A crash report recorded before your answer is deleted.</li>
+<li><strong>Outside Europe</strong>, statistics switch on at launch once Google tells the game that no consent form is needed where you are. If Google cannot tell, the game does so only when your phone’s network, SIM card and time zone all point outside Europe; otherwise it asks, as in Europe.</li>
+<li><strong>In Europe, the UK and Switzerland</strong>, the game starts with all statistics switched off. Until you answer, nothing is sent; events from the current session wait in memory only and are discarded unless you say yes during that session. A crash report recorded before your answer is deleted.</li>
 <li>After “No thanks”, all statistics stop at once and crash reports waiting on the device are deleted.</li>
 <li>Closing the card without answering decides nothing.</li>
+</ul>
+
+<h2>3b. Anonymous start counts (France, before you answer)</h2>
+<p>In France, before you answer, the game counts how many players open it and start or win each of the first 20 levels: one anonymous count per day and step, with no identifier and nothing stored on your phone. “No thanks” stops it.</p>
+<ul>
+<li><strong>What is sent:</strong> the day (UTC), the step (game opened for the first time, level N started, or won for the first time), the game version and the country “FR”. Nothing else.</li>
+<li><strong>Only a total:</strong> the request goes to a counting database of ours, hosted on Google Cloud Firestore, which only adds 1 to a total shared by every player of the same day. As with any connection, your IP address passes through Google’s servers while the request travels; we do not record it, and it is not stored with the count.</li>
+<li><strong>Only in France, only before you answer:</strong> the game reads your phone’s time zone, mobile network country and SIM country, in memory, to know whether you are in mainland France; if any of them points elsewhere or cannot be read, nothing is sent. After “Yes, happy to”, the statistics of section 2 take over; after “No thanks”, nothing more is counted.</li>
+<li>These counts are never linked to the statistics of section 2 or to ads. Because they point to no one, we keep them as long as the game is published.</li>
 </ul>
 
 <h2>4. Change your mind at any time</h2>
@@ -160,11 +171,13 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <ul>
 <li><strong>Analytics:</strong> detailed event data is kept for 2 months, then deleted; aggregated reports contain no identifier.</li>
 <li><strong>Crashlytics:</strong> crash reports are kept for 90 days.</li>
+<li><strong>Anonymous counts</strong> (section 3b): daily totals with no identifier, kept as long as the game is published.</li>
 <li><strong>Ads:</strong> Google keeps ad data according to its own policy.</li>
 </ul>
 
 <h2>9. Who processes the data, and where</h2>
 <p>For statistics, Google acts on our behalf as a service provider (“data processor”), under the Firebase terms. For ads, Google also uses the data for its own purposes, as described in section 5. Data may be processed in any country where Google has facilities, with the safeguards set out in Google’s terms. Apart from Google, and Unity Ads for ads (section 5), we do not share data with anyone, and we never sell it.</p>
+<p><strong>Anonymous counts:</strong> kept in our own Google Cloud Firestore database (section 3b), which Google hosts for us.</p>
 <p>More: <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Privacy and Security in Firebase</a> · <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a></p>
 
 <h2>10. Permissions</h2>
@@ -186,14 +199,15 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <!-- ============================================================== FRANÇAIS -->
 <section id="fr" lang="fr">
 <h1>Paws to Bed — Politique de confidentialité</h1>
-<p class="date">Date d’effet : 8 décembre 2026</p>
+<p class="date">Date d’effet : 9 décembre 2026</p>
 <p><strong>Paws to Bed</strong> (package Android <code>com.goodapps.pawstobed</code>) est un jeu de réflexion publié par GoodApps Studio (« nous »). Cette page explique simplement ce que le jeu garde sur votre appareil, ce qu’il peut envoyer, et les choix que vous avez.</p>
 <div class="short">
 <h2>L’essentiel</h2>
 <ul>
 <li><strong>Aucun compte</strong> à créer. Votre progression reste <strong>sur votre appareil</strong>.</li>
 <li>Si vous avez un profil <strong>Google Play Jeux</strong>, les succès gagnés dans le jeu s’y affichent aussi (section 7).</li>
-<li>Les statistiques de jeu et les rapports de plantage partent vers Google Firebase <strong>seulement si vous choisissez « Oui, volontiers »</strong>.</li>
+<li>Dans l’Espace économique européen, au Royaume-Uni et en Suisse, les statistiques de jeu et les rapports de plantage partent vers Google Firebase <strong>seulement si vous choisissez « Oui, volontiers »</strong>. Partout ailleurs, ils sont actifs dès le départ, et vous pouvez les couper à tout moment dans les Réglages, <strong>« Partager les stats »</strong>.</li>
+<li>En France, avant votre réponse, le jeu envoie aussi des <strong>comptes anonymes</strong>, sans identifiant (§3 bis).</li>
 <li>À partir du niveau 10, le jeu peut montrer une pub entre deux niveaux, jamais après un niveau raté. Les pubs viennent de Google AdMob, qui collecte lui-même certaines données (section 5). En Europe, au Royaume-Uni et en Suisse, Google demande d’abord votre consentement.</li>
 <li>L’achat facultatif « Sans pub » retire ces pubs pour de bon. Le paiement passe par Google Play ; nous ne voyons jamais vos données de paiement.</li>
 <li>Jamais votre nom, votre e-mail ni vos contacts. Nous ne vendons aucune donnée.</li>
@@ -203,7 +217,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <h2>1. Ce qui reste sur votre appareil</h2>
 <p>Le jeu enregistre votre progression dans le stockage privé de l’appli : niveau atteint, pièces, aides, vies, la maison des chats, quêtes du jour, réglages du son et de la musique, et votre réponse à la question des statistiques avec sa date (la trace de votre choix). Nous n’avons aucun serveur de jeu et ne recevons jamais ce fichier. Si la sauvegarde système de votre téléphone est activée, elle peut en garder une copie dans votre propre compte Google ; nous n’y avons pas accès. Désinstaller le jeu ou effacer ses données supprime tout. Si vous utilisez Google Play Jeux, le jeu garde aussi votre progression dans votre compte Google Play Jeux, pour la retrouver sur un nouveau téléphone. Nous n’y avons pas accès ; vous pouvez la supprimer depuis les paramètres de Google Play Jeux. Si vous touchez le bouton d’envoi sur la carte « Bravo ! » d’un défi du jour que vous venez de gagner, le jeu dessine l’image de ce tas (sa forme, la date, vos cœurs restants) dans son stockage privé et ouvre la feuille de partage d’Android : vous choisissez l’appli et la personne. L’image, une phrase et le lien de la fiche du jeu ne vont que là où vous les envoyez, jamais chez nous ; rien ne part si vous fermez la feuille. Dès le niveau 41, le bouton d’envoi au coin du tableau du chaton couché, sur la carte « Bravo ! », fait de même : le jeu fait de ce tableau une image ou un petit film (la fin du tas, le niveau, le nombre de chatons, le nom de votre chat) dans son stockage privé et ouvre la feuille de partage. Rien ne part sans votre toucher.</p>
 
-<h2>2. Les statistiques, si vous dites oui</h2>
+<h2>2. Les statistiques (Google Firebase)</h2>
 <p>Si vous acceptez, le jeu utilise <strong>Google Analytics pour Firebase</strong> et <strong>Firebase Crashlytics</strong> :</p>
 <ul>
 <li><strong>Événements de jeu :</strong> un niveau commencé, gagné ou raté (numéro, essai, durée, aides utilisées, cœurs restants), une aide utilisée, des pièces dépensées, un achat (quel article et à quel niveau, jamais le prix ni le reçu).</li>
@@ -214,15 +228,25 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <li><strong>Identifiants aléatoires</strong> créés à l’installation (identifiant d’instance, identifiants d’installation Crashlytics et Firebase). Ils changent si vous réinstallez le jeu ou effacez ses données.</li>
 <li><strong>Position approximative :</strong> pays et région, estimés par Google à partir de votre adresse IP. Dans l’UE, au Royaume-Uni et en Suisse, Google Analytics ne journalise ni ne garde l’adresse IP.</li>
 <li><strong>Rapports de plantage :</strong> la trace technique du plantage, l’état de l’appareil et de l’appli à ce moment, le niveau et l’écran en cours.</li>
-<li><strong>Réglages du jeu :</strong> le jeu demande à <strong>Firebase Remote Config</strong> les nombres que nous réglons à distance (la fréquence des pubs entre deux niveaux, les pièces et les aides gagnées). Il envoie l’identifiant d’installation Firebase ci-dessus et reçoit ces nombres. Nous pouvons donner à deux groupes de joueurs des nombres un peu différents pour les comparer. Sans votre oui, le jeu garde les nombres qu’il contient.</li>
+<li><strong>Réglages du jeu :</strong> le jeu demande à <strong>Firebase Remote Config</strong> les nombres que nous réglons à distance (la fréquence des pubs entre deux niveaux, les pièces et les aides gagnées). Il envoie l’identifiant d’installation Firebase ci-dessus et reçoit ces nombres. Nous pouvons donner à deux groupes de joueurs des nombres un peu différents pour les comparer. Statistiques coupées, le jeu garde les nombres qu’il contient.</li>
 </ul>
-<p><strong>Pourquoi :</strong> corriger les plantages, régler la difficulté des niveaux, voir ce qui plaît. Firebase ne collecte pas l’identifiant publicitaire, et ces statistiques ne servent pas à la publicité. <strong>Base légale :</strong> votre consentement (article 6.1.a du RGPD).</p>
+<p><strong>Pourquoi :</strong> corriger les plantages, régler la difficulté des niveaux, voir ce qui plaît. Firebase ne collecte pas l’identifiant publicitaire, et ces statistiques ne servent pas à la publicité. <strong>Base légale :</strong> votre consentement en Europe, au Royaume-Uni et en Suisse (article 6.1.a du RGPD) ; ailleurs, notre intérêt à corriger les plantages et à améliorer le jeu, auquel vous pouvez vous opposer à tout moment dans les Réglages.</p>
 
 <h2>3. Avant votre réponse, et après « Non merci »</h2>
 <ul>
-<li>Le jeu démarre avec toutes les statistiques coupées. Tant que vous n’avez pas répondu, rien ne part ; les événements de la session attendent en mémoire seulement et sont jetés si vous ne dites pas oui pendant cette session. Un rapport de plantage enregistré avant votre réponse est effacé.</li>
+<li><strong>Hors d’Europe</strong>, les statistiques s’allument au lancement dès que Google indique au jeu qu’aucun formulaire de consentement n’est requis là où vous êtes. Si Google ne peut pas le dire, le jeu ne le fait que si le réseau, la carte SIM et le fuseau horaire de votre téléphone indiquent tous un pays hors d’Europe ; sinon, il pose la question, comme en Europe.</li>
+<li><strong>En Europe, au Royaume-Uni et en Suisse</strong>, le jeu démarre avec toutes les statistiques coupées. Tant que vous n’avez pas répondu, rien ne part ; les événements de la session attendent en mémoire seulement et sont jetés si vous ne dites pas oui pendant cette session. Un rapport de plantage enregistré avant votre réponse est effacé.</li>
 <li>Après « Non merci », toutes les statistiques s’arrêtent aussitôt et les rapports de plantage en attente sur l’appareil sont effacés.</li>
 <li>Fermer la carte sans répondre ne décide rien.</li>
+</ul>
+
+<h2>3 bis. Comptes anonymes du début (France, avant votre réponse)</h2>
+<p>En France, avant votre réponse, le jeu compte combien de joueurs l’ouvrent, puis commencent ou gagnent chacun des 20 premiers niveaux : un compte anonyme par jour et par étape, sans identifiant et sans rien garder sur votre téléphone. « Non merci » l’arrête.</p>
+<ul>
+<li><strong>Ce qui part :</strong> le jour (UTC), l’étape (jeu ouvert pour la première fois, niveau N commencé, ou gagné pour la première fois), la version du jeu et le pays « FR ». Rien d’autre.</li>
+<li><strong>Un total, rien de plus :</strong> la requête va vers une base de comptes à nous, hébergée sur Google Cloud Firestore, qui ajoute seulement 1 à un total commun à tous les joueurs du même jour. Comme pour toute connexion, votre adresse IP passe par les serveurs de Google pendant l’envoi ; nous ne l’enregistrons pas, et elle n’est pas gardée avec le compte.</li>
+<li><strong>En France seulement, avant votre réponse seulement :</strong> le jeu lit en mémoire le fuseau horaire de votre téléphone, le pays de son réseau mobile et celui de sa carte SIM, pour savoir si vous êtes en France métropolitaine ; si l’un d’eux indique un autre pays ou reste illisible, rien ne part. Après « Oui, volontiers », les statistiques de la section 2 prennent le relais ; après « Non merci », plus rien n’est compté.</li>
+<li>Ces comptes ne sont jamais reliés aux statistiques de la section 2 ni aux pubs. Comme ils ne désignent personne, nous les gardons tant que le jeu est publié.</li>
 </ul>
 
 <h2>4. Changer d’avis à tout moment</h2>
@@ -245,11 +269,13 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <ul>
 <li><strong>Analytics :</strong> les événements détaillés sont gardés 2 mois, puis supprimés ; les rapports agrégés ne contiennent aucun identifiant.</li>
 <li><strong>Crashlytics :</strong> les rapports de plantage sont gardés 90 jours.</li>
+<li><strong>Comptes anonymes</strong> (§3 bis) : des totaux par jour sans identifiant, gardés tant que le jeu est publié.</li>
 <li><strong>Pubs :</strong> Google garde les données publicitaires selon ses propres règles.</li>
 </ul>
 
 <h2>9. Qui traite les données, et où</h2>
 <p>Pour les statistiques, Google agit pour notre compte, comme sous-traitant, selon les conditions de Firebase. Pour les pubs, Google utilise aussi les données pour ses propres finalités (section 5). Les données peuvent être traitées dans tout pays où Google a des installations, avec les garanties prévues par ses conditions. En dehors de Google, et d’Unity Ads pour les pubs (section 5), nous ne partageons les données avec personne, et ne les vendons jamais.</p>
+<p><strong>Comptes anonymes :</strong> rangés dans notre propre base Google Cloud Firestore (§3 bis), que Google héberge pour nous.</p>
 <p>En savoir plus : <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Confidentialité et sécurité dans Firebase</a> · <a href="https://policies.google.com/privacy?hl=fr" rel="noopener noreferrer">Règles de confidentialité de Google</a></p>
 
 <h2>10. Autorisations</h2>
@@ -271,14 +297,15 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <!-- ============================================================== ESPAÑOL -->
 <section id="es" lang="es">
 <h1>Paws to Bed — Política de privacidad</h1>
-<p class="date">Fecha de entrada en vigor: 8 de diciembre de 2026</p>
+<p class="date">Fecha de entrada en vigor: 9 de diciembre de 2026</p>
 <p><strong>Paws to Bed</strong> (paquete de Android <code>com.goodapps.pawstobed</code>) es un juego de puzles publicado por GoodApps Studio («nosotros»). Esta página explica, con palabras sencillas, qué guarda el juego en tu dispositivo, qué puede enviar y qué opciones tienes.</p>
 <div class="short">
 <h2>En resumen</h2>
 <ul>
 <li><strong>Sin cuenta</strong> que crear. Tu progreso se queda <strong>en tu dispositivo</strong>.</li>
 <li>Si tienes un perfil de <strong>Google Play Juegos</strong>, los logros que ganas en el juego también aparecen allí (sección 7).</li>
-<li>Las estadísticas de juego y los informes de errores se envían a Google Firebase <strong>solo si eliges «Sí, claro»</strong>.</li>
+<li>En el Espacio Económico Europeo, el Reino Unido y Suiza, las estadísticas de juego y los informes de errores se envían a Google Firebase <strong>solo si eliges «Sí, claro»</strong>. En el resto del mundo están activas desde el inicio, y puedes desactivarlas cuando quieras en Ajustes, <strong>«Compartir estadísticas»</strong>.</li>
+<li>En Francia, antes de que respondas, el juego también envía <strong>recuentos anónimos</strong>, sin identificador (apartado 3 bis).</li>
 <li>A partir del nivel 10, el juego puede mostrar un anuncio entre dos niveles, nunca después de un nivel fallido. Los anuncios los sirve Google AdMob, que recoge algunos datos por su cuenta (sección 5). En Europa, el Reino Unido y Suiza, Google te pide primero tu consentimiento.</li>
 <li>La compra opcional «Sin anuncios» los quita para siempre. El pago lo gestiona Google Play; nunca vemos tus datos de pago.</li>
 <li>Nunca tu nombre, tu correo ni tus contactos. Nunca vendemos datos.</li>
@@ -288,7 +315,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <h2>1. Lo que se queda en tu dispositivo</h2>
 <p>El juego guarda tu progreso en el almacenamiento privado de la app: nivel alcanzado, monedas, ayudas, vidas, la casa de los gatos, misiones del día, ajustes de sonido y música, y tu respuesta a la pregunta de las estadísticas con su fecha (la constancia de tu elección). No tenemos servidor de juego y nunca recibimos este archivo. Si la copia de seguridad del sistema está activada, puede guardar una copia en tu propia cuenta de Google; no tenemos acceso a ella. Desinstalar el juego o borrar sus datos lo elimina todo. Si usas Google Play Juegos, el juego también guarda tu progreso en tu cuenta de Google Play Juegos, para recuperarlo en un teléfono nuevo. No tenemos acceso a él; puedes borrarlo desde los ajustes de Google Play Juegos. Si tocas el botón de enviar en la tarjeta de victoria de un desafío del día que acabas de ganar, el juego dibuja una imagen de ese montón (su forma, la fecha, tus corazones restantes) en su almacenamiento privado y abre el menú para compartir de Android: tú eliges la app y la persona. La imagen, una frase y el enlace a la ficha del juego solo van adonde tú los envías, nunca a nosotros; si cierras el menú, no sale nada. Desde el nivel 41, el botón de enviar en la esquina del cuadro del gatito dormido, en la tarjeta de victoria, funciona igual: el juego hace con ese cuadro una imagen o un pequeño vídeo (el final del montón, el nivel, el número de gatitos, el nombre de tu gato) en su almacenamiento privado y abre el menú para compartir. No sale nada sin que lo toques.</p>
 
-<h2>2. Las estadísticas, si dices que sí</h2>
+<h2>2. Las estadísticas (Google Firebase)</h2>
 <p>Si aceptas, el juego usa <strong>Google Analytics para Firebase</strong> y <strong>Firebase Crashlytics</strong>:</p>
 <ul>
 <li><strong>Eventos de juego:</strong> un nivel empezado, ganado o fallido (número, intento, duración, ayudas usadas, corazones restantes), una ayuda usada, monedas gastadas, una compra (qué artículo y en qué nivel, nunca el precio ni el recibo).</li>
@@ -299,15 +326,25 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <li><strong>Identificadores aleatorios</strong> creados al instalar (ID de instancia, ID de instalación de Crashlytics y Firebase). Cambian si reinstalas el juego o borras sus datos.</li>
 <li><strong>Ubicación aproximada:</strong> país y región, estimados por Google a partir de tu dirección IP. En la UE, el Reino Unido y Suiza, Google Analytics no registra ni guarda la dirección IP.</li>
 <li><strong>Informes de errores:</strong> el rastro técnico del cierre, el estado del dispositivo y de la app en ese momento, y el nivel y la pantalla en los que estabas.</li>
-<li><strong>Ajustes del juego:</strong> el juego pide a <strong>Firebase Remote Config</strong> los números que ajustamos a distancia (cada cuánto sale un anuncio entre niveles, las monedas y ayudas que ganas). Envía el ID de instalación de Firebase indicado arriba y recibe esos números. Podemos dar a dos grupos de jugadores números un poco distintos para compararlos. Sin tu sí, el juego mantiene los números que trae.</li>
+<li><strong>Ajustes del juego:</strong> el juego pide a <strong>Firebase Remote Config</strong> los números que ajustamos a distancia (cada cuánto sale un anuncio entre niveles, las monedas y ayudas que ganas). Envía el ID de instalación de Firebase indicado arriba y recibe esos números. Podemos dar a dos grupos de jugadores números un poco distintos para compararlos. Con las estadísticas desactivadas, el juego mantiene los números que trae.</li>
 </ul>
-<p><strong>Para qué:</strong> corregir errores, ajustar la dificultad de los niveles y ver qué gusta a los jugadores. Firebase no recoge el ID de publicidad, y estas estadísticas no se usan para publicidad. <strong>Base jurídica:</strong> tu consentimiento (artículo 6.1.a del RGPD).</p>
+<p><strong>Para qué:</strong> corregir errores, ajustar la dificultad de los niveles y ver qué gusta a los jugadores. Firebase no recoge el ID de publicidad, y estas estadísticas no se usan para publicidad. <strong>Base jurídica:</strong> tu consentimiento en Europa, el Reino Unido y Suiza (artículo 6.1.a del RGPD); en el resto del mundo, nuestro interés en corregir errores y mejorar el juego, al que puedes oponerte en cualquier momento en Ajustes.</p>
 
 <h2>3. Antes de responder, y después de «No, gracias»</h2>
 <ul>
-<li>El juego empieza con todas las estadísticas desactivadas. Hasta que respondas, no se envía nada; los eventos de la sesión esperan solo en memoria y se descartan si no dices que sí durante esa sesión. Un informe de errores registrado antes de tu respuesta se borra.</li>
+<li><strong>Fuera de Europa</strong>, las estadísticas se activan al abrir el juego en cuanto Google le indica que donde estás no hace falta ningún formulario de consentimiento. Si Google no puede saberlo, el juego solo lo hace cuando la red, la tarjeta SIM y la zona horaria de tu teléfono indican un país fuera de Europa; si no, te pregunta, como en Europa.</li>
+<li><strong>En Europa, el Reino Unido y Suiza</strong>, el juego empieza con todas las estadísticas desactivadas. Hasta que respondas, no se envía nada; los eventos de la sesión esperan solo en memoria y se descartan si no dices que sí durante esa sesión. Un informe de errores registrado antes de tu respuesta se borra.</li>
 <li>Tras «No, gracias», todas las estadísticas se detienen al instante y se borran los informes de errores pendientes en el dispositivo.</li>
 <li>Cerrar la tarjeta sin responder no decide nada.</li>
+</ul>
+
+<h2>3 bis. Recuentos anónimos del inicio (Francia, antes de responder)</h2>
+<p>En Francia, antes de que respondas, el juego cuenta cuántos jugadores lo abren y empiezan o superan cada uno de los 20 primeros niveles: un recuento anónimo por día y por paso, sin identificador y sin guardar nada en tu teléfono. «No, gracias» lo detiene.</p>
+<ul>
+<li><strong>Qué se envía:</strong> el día (UTC), el paso (juego abierto por primera vez, nivel N empezado, o superado por primera vez), la versión del juego y el país «FR». Nada más.</li>
+<li><strong>Solo un total:</strong> la petición va a una base de recuentos nuestra, alojada en Google Cloud Firestore, que solo suma 1 a un total común a todos los jugadores del mismo día. Como en cualquier conexión, tu dirección IP pasa por los servidores de Google durante el envío; no la registramos y no se guarda con el recuento.</li>
+<li><strong>Solo en Francia, solo antes de responder:</strong> el juego lee en memoria la zona horaria de tu teléfono, el país de su red móvil y el de su tarjeta SIM, para saber si estás en la Francia metropolitana; si alguno indica otro país o no se puede leer, no se envía nada. Tras «Sí, claro», toman el relevo las estadísticas del apartado 2; tras «No, gracias», ya no se cuenta nada.</li>
+<li>Estos recuentos nunca se vinculan a las estadísticas del apartado 2 ni a los anuncios. Como no señalan a nadie, los guardamos mientras el juego esté publicado.</li>
 </ul>
 
 <h2>4. Cambia de opinión cuando quieras</h2>
@@ -330,11 +367,13 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <ul>
 <li><strong>Analytics:</strong> los eventos detallados se guardan 2 meses y luego se eliminan; los informes agregados no contienen ningún identificador.</li>
 <li><strong>Crashlytics:</strong> los informes de errores se guardan 90 días.</li>
+<li><strong>Recuentos anónimos</strong> (apartado 3 bis): totales por día sin identificador, guardados mientras el juego esté publicado.</li>
 <li><strong>Anuncios:</strong> Google guarda los datos publicitarios según su propia política.</li>
 </ul>
 
 <h2>9. Quién trata los datos, y dónde</h2>
 <p>Para las estadísticas, Google actúa en nuestro nombre como encargado del tratamiento, según las condiciones de Firebase. Para los anuncios, Google también usa los datos para sus propios fines (sección 5). Los datos pueden tratarse en cualquier país donde Google tenga instalaciones, con las garantías de sus condiciones. Aparte de Google, y de Unity Ads para los anuncios (sección 5), no compartimos los datos con nadie y nunca los vendemos.</p>
+<p><strong>Recuentos anónimos:</strong> guardados en nuestra propia base de Google Cloud Firestore (apartado 3 bis), que Google aloja para nosotros.</p>
 <p>Más información: <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Privacidad y seguridad en Firebase</a> · <a href="https://policies.google.com/privacy?hl=es" rel="noopener noreferrer">Política de privacidad de Google</a></p>
 
 <h2>10. Permisos</h2>
@@ -356,14 +395,15 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <!-- ============================================================== DEUTSCH -->
 <section id="de" lang="de">
 <h1>Paws to Bed — Datenschutzerklärung</h1>
-<p class="date">Gültig ab: 8. Dezember 2026</p>
+<p class="date">Gültig ab: 9. Dezember 2026</p>
 <p><strong>Paws to Bed</strong> (Android-Paket <code>com.goodapps.pawstobed</code>) ist ein Puzzlespiel von GoodApps Studio („wir“). Diese Seite erklärt in einfachen Worten, was das Spiel auf deinem Gerät speichert, was es senden kann und welche Wahl du hast.</p>
 <div class="short">
 <h2>Kurz gesagt</h2>
 <ul>
 <li><strong>Kein Konto</strong> nötig. Dein Fortschritt bleibt <strong>auf deinem Gerät</strong>.</li>
 <li>Wenn du ein <strong>Google Play Spiele</strong>-Profil hast, erscheinen die Erfolge, die du im Spiel sammelst, auch dort (Abschnitt 7).</li>
-<li>Spielstatistiken und Absturzberichte gehen an Google Firebase, <strong>nur wenn du „Ja, gern“ wählst</strong>.</li>
+<li>Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz gehen Spielstatistiken und Absturzberichte an Google Firebase, <strong>nur wenn du „Ja, gern“ wählst</strong>. Überall sonst sind sie von Anfang an eingeschaltet, und du kannst sie jederzeit in den Einstellungen ausschalten, <strong>„Statistiken teilen“</strong>.</li>
+<li>In Frankreich sendet das Spiel vor deiner Antwort außerdem <strong>anonyme Zähler</strong> ohne Kennung (Abschnitt 3a).</li>
 <li>Ab Level 10 kann das Spiel zwischen zwei Levels eine Werbung zeigen, nie nach einem verlorenen Level. Die Werbung kommt von Google AdMob, das selbst einige Daten erhebt (Abschnitt 5). In Europa, im Vereinigten Königreich und in der Schweiz fragt Google zuerst nach deiner Einwilligung.</li>
 <li>Der freiwillige Kauf „Ohne Werbung“ entfernt diese Werbung für immer. Die Zahlung läuft über Google Play; deine Zahlungsdaten sehen wir nie.</li>
 <li>Nie dein Name, deine E-Mail oder deine Kontakte. Wir verkaufen keine Daten.</li>
@@ -373,7 +413,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <h2>1. Was auf deinem Gerät bleibt</h2>
 <p>Das Spiel speichert deinen Fortschritt im privaten Speicher der App: erreichtes Level, Münzen, Hilfen, Leben, das Katzenhaus, Tagesaufgaben, Ton- und Musikeinstellungen sowie deine Antwort auf die Statistik-Frage mit Datum (der Nachweis deiner Wahl). Wir haben keinen Spielserver und erhalten diese Datei nie. Ist die Systemsicherung deines Telefons aktiv, kann sie eine Kopie in deinem eigenen Google-Konto behalten; darauf haben wir keinen Zugriff. Wenn du das Spiel deinstallierst oder seine Daten löschst, ist alles weg. Wenn du Google Play Spiele nutzt, speichert das Spiel deinen Fortschritt auch in deinem Google Play Spiele-Konto, damit er auf einem neuen Handy zurückkommt. Wir haben keinen Zugriff darauf; du kannst ihn in den Einstellungen von Google Play Spiele löschen. Wenn du nach einer gewonnenen Tages-Challenge auf der Siegeskarte auf den Senden-Knopf tippst, zeichnet das Spiel ein Bild dieses Haufens (seine Form, das Datum, deine übrigen Herzen) in seinen privaten Speicher und öffnet das Teilen-Menü von Android: Du wählst die App und die Person. Das Bild, ein Satz und ein Link zur Store-Seite des Spiels gehen nur dorthin, wohin du sie schickst, nie an uns; schließt du das Menü, geht nichts raus. Ab Level 41 funktioniert die Senden-Schaltfläche in der Ecke des Bildes mit dem schlafenden Kätzchen auf der Siegeskarte genauso: Das Spiel macht daraus ein Bild oder einen kurzen Film (das Ende des Haufens, das Level, die Zahl der Kätzchen, den Namen deiner Katze) im privaten Speicher und öffnet das Teilen-Menü. Ohne dein Tippen geht nichts raus.</p>
 
-<h2>2. Statistiken, wenn du Ja sagst</h2>
+<h2>2. Statistiken (Google Firebase)</h2>
 <p>Wenn du zustimmst, nutzt das Spiel <strong>Google Analytics für Firebase</strong> und <strong>Firebase Crashlytics</strong>:</p>
 <ul>
 <li><strong>Spielereignisse:</strong> ein Level begonnen, gewonnen oder verloren (Nummer, Versuch, Dauer, genutzte Hilfen, übrige Herzen), eine genutzte Hilfe, ausgegebene Münzen, ein Kauf (welcher Artikel und in welchem Level, nie der Preis oder der Beleg).</li>
@@ -384,15 +424,25 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <li><strong>Zufällige Kennungen</strong>, die bei der Installation entstehen (App-Instanz-ID, Installations-IDs von Crashlytics und Firebase). Sie ändern sich, wenn du das Spiel neu installierst oder seine Daten löschst.</li>
 <li><strong>Ungefährer Standort:</strong> Land und Region, von Google aus deiner IP-Adresse geschätzt. Für Nutzer in der EU, im Vereinigten Königreich und in der Schweiz protokolliert und speichert Google Analytics die IP-Adresse nicht.</li>
 <li><strong>Absturzberichte:</strong> die technische Spur des Absturzes, der Zustand von Gerät und App in diesem Moment sowie das Level und der Bildschirm, auf dem du warst.</li>
-<li><strong>Spieleinstellungen:</strong> Das Spiel fragt bei <strong>Firebase Remote Config</strong> die Zahlen ab, die wir aus der Ferne einstellen (wie oft zwischen zwei Leveln Werbung kommt, die Münzen und Hilfen, die du gewinnst). Es sendet die oben genannte Firebase-Installations-ID und erhält diese Zahlen. Wir können zwei Gruppen von Spielern leicht unterschiedliche Zahlen geben, um sie zu vergleichen. Ohne dein Ja behält das Spiel die eingebauten Zahlen.</li>
+<li><strong>Spieleinstellungen:</strong> Das Spiel fragt bei <strong>Firebase Remote Config</strong> die Zahlen ab, die wir aus der Ferne einstellen (wie oft zwischen zwei Leveln Werbung kommt, die Münzen und Hilfen, die du gewinnst). Es sendet die oben genannte Firebase-Installations-ID und erhält diese Zahlen. Wir können zwei Gruppen von Spielern leicht unterschiedliche Zahlen geben, um sie zu vergleichen. Sind die Statistiken aus, behält das Spiel die eingebauten Zahlen.</li>
 </ul>
-<p><strong>Wozu:</strong> um Abstürze zu beheben, die Schwierigkeit der Levels abzustimmen und zu sehen, was Spielern gefällt. Firebase erhebt keine Werbe-ID, und diese Statistiken dienen nicht der Werbung. <strong>Rechtsgrundlage:</strong> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO).</p>
+<p><strong>Wozu:</strong> um Abstürze zu beheben, die Schwierigkeit der Levels abzustimmen und zu sehen, was Spielern gefällt. Firebase erhebt keine Werbe-ID, und diese Statistiken dienen nicht der Werbung. <strong>Rechtsgrundlage:</strong> in Europa, im Vereinigten Königreich und in der Schweiz deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO); anderswo unser Interesse, Abstürze zu beheben und das Spiel zu verbessern, dem du jederzeit in den Einstellungen widersprechen kannst.</p>
 
 <h2>3. Vor deiner Antwort und nach „Nein, danke“</h2>
 <ul>
-<li>Das Spiel startet mit ausgeschalteten Statistiken. Bis du antwortest, wird nichts gesendet; Ereignisse der Sitzung warten nur im Arbeitsspeicher und werden verworfen, wenn du in dieser Sitzung nicht Ja sagst. Ein Absturzbericht von vor deiner Antwort wird gelöscht.</li>
+<li><strong>Außerhalb Europas</strong> schalten sich die Statistiken beim Start ein, sobald Google dem Spiel mitteilt, dass dort, wo du bist, kein Einwilligungsformular nötig ist. Kann Google das nicht sagen, tut das Spiel es nur, wenn Mobilfunknetz, SIM-Karte und Zeitzone deines Handys alle auf ein Land außerhalb Europas zeigen; sonst fragt es, wie in Europa.</li>
+<li><strong>In Europa, im Vereinigten Königreich und in der Schweiz</strong> startet das Spiel mit ausgeschalteten Statistiken. Bis du antwortest, wird nichts gesendet; Ereignisse der Sitzung warten nur im Arbeitsspeicher und werden verworfen, wenn du in dieser Sitzung nicht Ja sagst. Ein Absturzbericht von vor deiner Antwort wird gelöscht.</li>
 <li>Nach „Nein, danke“ stoppen alle Statistiken sofort, und wartende Absturzberichte auf dem Gerät werden gelöscht.</li>
 <li>Die Karte ohne Antwort zu schließen entscheidet nichts.</li>
+</ul>
+
+<h2>3a. Anonyme Zähler zum Start (Frankreich, vor deiner Antwort)</h2>
+<p>In Frankreich zählt das Spiel vor deiner Antwort, wie viele Spieler es öffnen und jedes der ersten 20 Level beginnen oder schaffen: ein anonymer Zähler pro Tag und Schritt, ohne Kennung und ohne etwas auf deinem Handy zu speichern. „Nein, danke“ beendet ihn.</p>
+<ul>
+<li><strong>Was gesendet wird:</strong> der Tag (UTC), der Schritt (Spiel zum ersten Mal geöffnet, Level N begonnen oder zum ersten Mal geschafft), die Spielversion und das Land „FR“. Sonst nichts.</li>
+<li><strong>Nur eine Summe:</strong> Die Anfrage geht an eine eigene Zähl-Datenbank bei Google Cloud Firestore, die nur eine Summe für alle Spieler desselben Tages um 1 erhöht. Wie bei jeder Verbindung läuft deine IP-Adresse beim Senden über die Server von Google; wir speichern sie nicht, und sie wird nicht mit dem Zähler gespeichert.</li>
+<li><strong>Nur in Frankreich, nur vor deiner Antwort:</strong> Das Spiel liest im Arbeitsspeicher die Zeitzone deines Handys, das Land seines Mobilfunknetzes und das seiner SIM-Karte, um zu wissen, ob du im europäischen Teil Frankreichs bist; zeigt eines davon auf ein anderes Land oder ist es nicht lesbar, wird nichts gesendet. Nach „Ja, gern“ übernehmen die Statistiken aus Abschnitt 2; nach „Nein, danke“ wird nichts mehr gezählt.</li>
+<li>Diese Zähler werden nie mit den Statistiken aus Abschnitt 2 oder mit Werbung verknüpft. Da sie auf niemanden zeigen, bewahren wir sie auf, solange das Spiel veröffentlicht ist.</li>
 </ul>
 
 <h2>4. Jederzeit umentscheiden</h2>
@@ -415,11 +465,13 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <ul>
 <li><strong>Analytics:</strong> detaillierte Ereignisdaten werden 2 Monate aufbewahrt und dann gelöscht; zusammengefasste Berichte enthalten keine Kennung.</li>
 <li><strong>Crashlytics:</strong> Absturzberichte werden 90 Tage aufbewahrt.</li>
+<li><strong>Anonyme Zähler</strong> (Abschnitt 3a): Tagessummen ohne Kennung, aufbewahrt, solange das Spiel veröffentlicht ist.</li>
 <li><strong>Werbung:</strong> Google bewahrt Werbedaten nach seinen eigenen Regeln auf.</li>
 </ul>
 
 <h2>9. Wer die Daten verarbeitet, und wo</h2>
 <p>Für die Statistiken handelt Google in unserem Auftrag als Auftragsverarbeiter, nach den Firebase-Bedingungen. Für die Werbung nutzt Google die Daten auch für eigene Zwecke (Abschnitt 5). Die Daten können in jedem Land verarbeitet werden, in dem Google Einrichtungen hat, mit den Garantien seiner Bedingungen. Außer an Google, und für Werbung an Unity Ads (Abschnitt 5), geben wir die Daten an niemanden weiter und verkaufen sie nie.</p>
+<p><strong>Anonyme Zähler:</strong> gespeichert in unserer eigenen Datenbank bei Google Cloud Firestore (Abschnitt 3a), die Google für uns betreibt.</p>
 <p>Mehr: <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Datenschutz und Sicherheit in Firebase</a> · <a href="https://policies.google.com/privacy?hl=de" rel="noopener noreferrer">Datenschutzerklärung von Google</a></p>
 
 <h2>10. Berechtigungen</h2>
@@ -441,14 +493,15 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <!-- ============================================================== ITALIANO -->
 <section id="it" lang="it">
 <h1>Paws to Bed — Informativa sulla privacy</h1>
-<p class="date">Data di entrata in vigore: 8 dicembre 2026</p>
+<p class="date">Data di entrata in vigore: 9 dicembre 2026</p>
 <p><strong>Paws to Bed</strong> (pacchetto Android <code>com.goodapps.pawstobed</code>) è un gioco rompicapo pubblicato da GoodApps Studio («noi»). Questa pagina spiega, in parole semplici, cosa il gioco conserva sul tuo dispositivo, cosa può inviare e quali scelte hai.</p>
 <div class="short">
 <h2>In breve</h2>
 <ul>
 <li><strong>Nessun account</strong> da creare. I tuoi progressi restano <strong>sul tuo dispositivo</strong>.</li>
 <li>Se hai un profilo <strong>Google Play Giochi</strong>, i traguardi che ottieni nel gioco compaiono anche lì (sezione 7).</li>
-<li>Le statistiche di gioco e i rapporti sugli arresti anomali vanno a Google Firebase <strong>solo se scegli «Sì, volentieri»</strong>.</li>
+<li>Nello Spazio economico europeo, nel Regno Unito e in Svizzera, le statistiche di gioco e i rapporti sugli arresti anomali vanno a Google Firebase <strong>solo se scegli «Sì, volentieri»</strong>. Altrove sono attive fin dall’inizio, e puoi disattivarle quando vuoi nelle Impostazioni, <strong>«Condividi statistiche»</strong>.</li>
+<li>In Francia, prima della tua risposta, il gioco invia anche <strong>conteggi anonimi</strong>, senza identificatori (sezione 3-bis).</li>
 <li>Dal livello 10, il gioco può mostrare una pubblicità tra due livelli, mai dopo un livello perso. Le pubblicità sono fornite da Google AdMob, che raccoglie da sé alcuni dati (sezione 5). In Europa, nel Regno Unito e in Svizzera, Google chiede prima il tuo consenso.</li>
 <li>L’acquisto facoltativo «Senza pubblicità» le toglie per sempre. Il pagamento è gestito da Google Play; non vediamo mai i tuoi dati di pagamento.</li>
 <li>Mai il tuo nome, la tua email o i tuoi contatti. Non vendiamo mai dati.</li>
@@ -458,7 +511,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <h2>1. Cosa resta sul tuo dispositivo</h2>
 <p>Il gioco salva i tuoi progressi nella memoria privata dell’app: livello raggiunto, monete, aiuti, vite, la casa dei gatti, missioni del giorno, impostazioni di suoni e musica, e la tua risposta alla domanda sulle statistiche con la sua data (la prova della tua scelta). Non abbiamo un server di gioco e non riceviamo mai questo file. Se il backup di sistema del telefono è attivo, può conservarne una copia nel tuo account Google; noi non vi abbiamo accesso. Disinstallare il gioco o cancellarne i dati elimina tutto. Se usi Google Play Giochi, il gioco conserva i tuoi progressi anche nel tuo account Google Play Giochi, così li ritrovi su un nuovo telefono. Non vi abbiamo accesso; puoi cancellarli dalle impostazioni di Google Play Giochi. Se tocchi il pulsante di invio sulla carta di vittoria di una sfida del giorno appena vinta, il gioco disegna un’immagine di quel mucchio (la sua forma, la data, i cuori rimasti) nella sua memoria privata e apre il menu di condivisione di Android: scegli tu l’app e la persona. L’immagine, una frase e il link alla pagina del gioco vanno solo dove li mandi, mai a noi; se chiudi il menu, non parte nulla. Dal livello 41, il pulsante di invio nell’angolo del quadro del gattino addormentato, sulla carta della vittoria, funziona allo stesso modo: il gioco ne fa un’immagine o un piccolo filmato (la fine del mucchio, il livello, il numero di gattini, il nome del tuo gatto) nella sua memoria privata e apre il menu di condivisione. Non parte nulla senza il tuo tocco.</p>
 
-<h2>2. Le statistiche, se dici di sì</h2>
+<h2>2. Le statistiche (Google Firebase)</h2>
 <p>Se accetti, il gioco usa <strong>Google Analytics per Firebase</strong> e <strong>Firebase Crashlytics</strong>:</p>
 <ul>
 <li><strong>Eventi di gioco:</strong> un livello iniziato, vinto o perso (numero, tentativo, durata, aiuti usati, cuori rimasti), un aiuto usato, monete spese, un acquisto (quale articolo e a quale livello, mai il prezzo né la ricevuta).</li>
@@ -469,15 +522,25 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <li><strong>Identificatori casuali</strong> creati all’installazione (ID istanza, ID di installazione di Crashlytics e Firebase). Cambiano se reinstalli il gioco o ne cancelli i dati.</li>
 <li><strong>Posizione approssimativa:</strong> paese e regione, stimati da Google dal tuo indirizzo IP. Per gli utenti nell’UE, nel Regno Unito e in Svizzera, Google Analytics non registra né conserva l’indirizzo IP.</li>
 <li><strong>Rapporti sugli arresti anomali:</strong> la traccia tecnica dell’arresto, lo stato del dispositivo e dell’app in quel momento, il livello e la schermata in cui eri.</li>
-<li><strong>Impostazioni del gioco:</strong> il gioco chiede a <strong>Firebase Remote Config</strong> i numeri che regoliamo a distanza (ogni quanto compare una pubblicità tra due livelli, le monete e gli aiuti che vinci). Invia l’ID di installazione Firebase indicato sopra e riceve questi numeri. Possiamo dare a due gruppi di giocatori numeri un po’ diversi per confrontarli. Senza il tuo sì, il gioco tiene i numeri che contiene.</li>
+<li><strong>Impostazioni del gioco:</strong> il gioco chiede a <strong>Firebase Remote Config</strong> i numeri che regoliamo a distanza (ogni quanto compare una pubblicità tra due livelli, le monete e gli aiuti che vinci). Invia l’ID di installazione Firebase indicato sopra e riceve questi numeri. Possiamo dare a due gruppi di giocatori numeri un po’ diversi per confrontarli. Con le statistiche disattivate, il gioco tiene i numeri che contiene.</li>
 </ul>
-<p><strong>Perché:</strong> per correggere gli arresti anomali, regolare la difficoltà dei livelli e capire cosa piace ai giocatori. Firebase non raccoglie l’ID pubblicità, e queste statistiche non servono alla pubblicità. <strong>Base giuridica:</strong> il tuo consenso (articolo 6, paragrafo 1, lettera a) del GDPR).</p>
+<p><strong>Perché:</strong> per correggere gli arresti anomali, regolare la difficoltà dei livelli e capire cosa piace ai giocatori. Firebase non raccoglie l’ID pubblicità, e queste statistiche non servono alla pubblicità. <strong>Base giuridica:</strong> il tuo consenso in Europa, nel Regno Unito e in Svizzera (articolo 6, paragrafo 1, lettera a) del GDPR); altrove, il nostro interesse a correggere gli arresti anomali e a migliorare il gioco, al quale puoi opporti in qualsiasi momento nelle Impostazioni.</p>
 
 <h2>3. Prima della tua risposta, e dopo «No, grazie»</h2>
 <ul>
-<li>Il gioco parte con tutte le statistiche disattivate. Finché non rispondi, non parte nulla; gli eventi della sessione attendono solo in memoria e vengono scartati se non dici di sì durante quella sessione. Un rapporto di arresto registrato prima della tua risposta viene cancellato.</li>
+<li><strong>Fuori dall’Europa</strong>, le statistiche si attivano all’avvio non appena Google indica al gioco che dove ti trovi non serve alcun modulo di consenso. Se Google non può dirlo, il gioco lo fa solo quando la rete, la scheda SIM e il fuso orario del telefono indicano tutti un paese fuori dall’Europa; altrimenti chiede, come in Europa.</li>
+<li><strong>In Europa, nel Regno Unito e in Svizzera</strong>, il gioco parte con tutte le statistiche disattivate. Finché non rispondi, non parte nulla; gli eventi della sessione attendono solo in memoria e vengono scartati se non dici di sì durante quella sessione. Un rapporto di arresto registrato prima della tua risposta viene cancellato.</li>
 <li>Dopo «No, grazie», tutte le statistiche si fermano subito e i rapporti in attesa sul dispositivo vengono cancellati.</li>
 <li>Chiudere la scheda senza rispondere non decide nulla.</li>
+</ul>
+
+<h2>3-bis. Conteggi anonimi dell’inizio (Francia, prima della tua risposta)</h2>
+<p>In Francia, prima della tua risposta, il gioco conta quanti giocatori lo aprono e iniziano o vincono ciascuno dei primi 20 livelli: un conteggio anonimo per giorno e per passo, senza identificatori e senza salvare nulla sul telefono. «No, grazie» lo ferma.</p>
+<ul>
+<li><strong>Cosa viene inviato:</strong> il giorno (UTC), il passo (gioco aperto per la prima volta, livello N iniziato, o vinto per la prima volta), la versione del gioco e il paese «FR». Nient’altro.</li>
+<li><strong>Solo un totale:</strong> la richiesta va a un nostro database di conteggi, ospitato su Google Cloud Firestore, che aggiunge solo 1 a un totale comune a tutti i giocatori dello stesso giorno. Come per ogni connessione, il tuo indirizzo IP passa dai server di Google durante l’invio; non lo registriamo e non viene conservato con il conteggio.</li>
+<li><strong>Solo in Francia, solo prima della tua risposta:</strong> il gioco legge in memoria il fuso orario del telefono, il paese della sua rete mobile e quello della sua scheda SIM, per sapere se sei nella Francia metropolitana; se uno di questi indica un altro paese o non si legge, non parte nulla. Dopo «Sì, volentieri» subentrano le statistiche della sezione 2; dopo «No, grazie» non si conta più nulla.</li>
+<li>Questi conteggi non vengono mai collegati alle statistiche della sezione 2 né alla pubblicità. Poiché non indicano nessuno, li conserviamo finché il gioco è pubblicato.</li>
 </ul>
 
 <h2>4. Cambia idea quando vuoi</h2>
@@ -500,11 +563,13 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <ul>
 <li><strong>Analytics:</strong> i dati dettagliati degli eventi sono conservati 2 mesi, poi cancellati; i rapporti aggregati non contengono identificatori.</li>
 <li><strong>Crashlytics:</strong> i rapporti sugli arresti anomali sono conservati 90 giorni.</li>
+<li><strong>Conteggi anonimi</strong> (sezione 3-bis): totali giornalieri senza identificatori, conservati finché il gioco è pubblicato.</li>
 <li><strong>Pubblicità:</strong> Google conserva i dati pubblicitari secondo le proprie norme.</li>
 </ul>
 
 <h2>9. Chi tratta i dati, e dove</h2>
 <p>Per le statistiche, Google agisce per nostro conto come responsabile del trattamento, secondo le condizioni di Firebase. Per la pubblicità, Google usa i dati anche per scopi propri (sezione 5). I dati possono essere trattati in qualsiasi paese in cui Google ha strutture, con le garanzie previste dalle sue condizioni. Oltre a Google, e a Unity Ads per la pubblicità (sezione 5), non condividiamo i dati con nessuno e non li vendiamo mai.</p>
+<p><strong>Conteggi anonimi:</strong> conservati nel nostro database su Google Cloud Firestore (sezione 3-bis), che Google ospita per noi.</p>
 <p>Per saperne di più: <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Privacy e sicurezza in Firebase</a> · <a href="https://policies.google.com/privacy?hl=it" rel="noopener noreferrer">Norme sulla privacy di Google</a></p>
 
 <h2>10. Autorizzazioni</h2>
@@ -526,14 +591,15 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <!-- ============================================================== PORTUGUÊS (BRASIL) -->
 <section id="pt-BR" lang="pt-BR">
 <h1>Paws to Bed — Política de privacidade</h1>
-<p class="date">Data de vigência: 8 de dezembro de 2026</p>
+<p class="date">Data de vigência: 9 de dezembro de 2026</p>
 <p><strong>Paws to Bed</strong> (pacote Android <code>com.goodapps.pawstobed</code>) é um jogo de quebra-cabeça publicado pela GoodApps Studio (“nós”). Esta página explica, em palavras simples, o que o jogo guarda no seu dispositivo, o que ele pode enviar e quais escolhas você tem.</p>
 <div class="short">
 <h2>Resumo</h2>
 <ul>
 <li><strong>Sem conta</strong> para criar. Seu progresso fica <strong>no seu dispositivo</strong>.</li>
 <li>Se você tem um perfil no <strong>Google Play Games</strong>, as conquistas que você ganha no jogo também aparecem lá (seção 7).</li>
-<li>As estatísticas de jogo e os relatórios de falhas vão para o Google Firebase <strong>só se você escolher “Sim, claro”</strong>.</li>
+<li>No Espaço Econômico Europeu, no Reino Unido e na Suíça, as estatísticas de jogo e os relatórios de falhas vão para o Google Firebase <strong>só se você escolher “Sim, claro”</strong>. Nos outros lugares, elas ficam ligadas desde o início, e você pode desligá-las quando quiser nas Configurações, <strong>“Compartilhar estatísticas”</strong>.</li>
+<li>Na França, antes da sua resposta, o jogo também envia <strong>contagens anônimas</strong>, sem identificador (seção 3-A).</li>
 <li>A partir da fase 10, o jogo pode mostrar um anúncio entre duas fases, nunca depois de uma fase perdida. Os anúncios vêm do Google AdMob, que coleta alguns dados por conta própria (seção 5). Na Europa, no Reino Unido e na Suíça, o Google pede seu consentimento antes.</li>
 <li>A compra opcional “Sem anúncios” remove esses anúncios de vez. O pagamento é feito pelo Google Play; nunca vemos seus dados de pagamento.</li>
 <li>Nunca seu nome, seu e-mail ou seus contatos. Nunca vendemos dados.</li>
@@ -543,7 +609,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <h2>1. O que fica no seu dispositivo</h2>
 <p>O jogo salva seu progresso no armazenamento privado do app: fase alcançada, moedas, ajudas, vidas, a casa dos gatos, missões do dia, ajustes de som e música, e sua resposta à pergunta das estatísticas com a data (o registro da sua escolha). Não temos servidor de jogo e nunca recebemos esse arquivo. Se o backup do sistema do celular estiver ativado, ele pode guardar uma cópia na sua própria conta Google; não temos acesso a ela. Desinstalar o jogo ou limpar seus dados apaga tudo. Se você usa o Google Play Games, o jogo também guarda seu progresso na sua conta do Google Play Games, para que ele volte em um celular novo. Não temos acesso a ele; você pode apagá-lo nas configurações do Google Play Games. Se você tocar no botão de enviar no cartão de vitória de um desafio do dia que acabou de vencer, o jogo desenha uma imagem dessa pilha (o formato, a data, os corações restantes) no armazenamento privado dele e abre o menu de compartilhamento do Android: você escolhe o app e a pessoa. A imagem, uma frase e o link da página do jogo só vão para onde você enviar, nunca para nós; se você fechar o menu, nada sai. A partir do nível 41, o botão de enviar no canto do quadro do gatinho dormindo, no cartão de vitória, funciona do mesmo jeito: o jogo faz desse quadro uma imagem ou um pequeno vídeo (o fim da pilha, o nível, o número de gatinhos, o nome do seu gato) no armazenamento privado dele e abre o menu de compartilhamento. Nada sai sem o seu toque.</p>
 
-<h2>2. As estatísticas, se você disser sim</h2>
+<h2>2. As estatísticas (Google Firebase)</h2>
 <p>Se você aceitar, o jogo usa o <strong>Google Analytics para Firebase</strong> e o <strong>Firebase Crashlytics</strong>:</p>
 <ul>
 <li><strong>Eventos do jogo:</strong> uma fase iniciada, vencida ou perdida (número, tentativa, duração, ajudas usadas, corações restantes), uma ajuda usada, moedas gastas, uma compra (qual item e em qual fase, nunca o preço nem o recibo).</li>
@@ -554,15 +620,25 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <li><strong>Identificadores aleatórios</strong> criados na instalação (ID da instância, IDs de instalação do Crashlytics e do Firebase). Eles mudam se você reinstalar o jogo ou limpar seus dados.</li>
 <li><strong>Localização aproximada:</strong> país e região, estimados pelo Google a partir do seu endereço IP. Para usuários na UE, no Reino Unido e na Suíça, o Google Analytics não registra nem guarda o endereço IP.</li>
 <li><strong>Relatórios de falhas:</strong> o rastro técnico da falha, o estado do aparelho e do app naquele momento, e a fase e a tela em que você estava.</li>
-<li><strong>Ajustes do jogo:</strong> o jogo pede ao <strong>Firebase Remote Config</strong> os números que ajustamos a distância (a frequência dos anúncios entre fases, as moedas e ajudas que você ganha). Ele envia o ID de instalação do Firebase indicado acima e recebe esses números. Podemos dar a dois grupos de jogadores números um pouco diferentes para compará-los. Sem o seu sim, o jogo mantém os números que já traz.</li>
+<li><strong>Ajustes do jogo:</strong> o jogo pede ao <strong>Firebase Remote Config</strong> os números que ajustamos a distância (a frequência dos anúncios entre fases, as moedas e ajudas que você ganha). Ele envia o ID de instalação do Firebase indicado acima e recebe esses números. Podemos dar a dois grupos de jogadores números um pouco diferentes para compará-los. Com as estatísticas desligadas, o jogo mantém os números que já traz.</li>
 </ul>
-<p><strong>Para quê:</strong> corrigir falhas, ajustar a dificuldade das fases e ver do que os jogadores gostam. O Firebase não coleta o ID de publicidade, e essas estatísticas não são usadas para publicidade. <strong>Base legal:</strong> seu consentimento (LGPD, art. 7º, I; RGPD, art. 6(1)(a)).</p>
+<p><strong>Para quê:</strong> corrigir falhas, ajustar a dificuldade das fases e ver do que os jogadores gostam. O Firebase não coleta o ID de publicidade, e essas estatísticas não são usadas para publicidade. <strong>Base legal:</strong> seu consentimento na Europa, no Reino Unido e na Suíça (RGPD, art. 6(1)(a)); nos outros lugares, inclusive no Brasil, nosso legítimo interesse em corrigir falhas e melhorar o jogo (LGPD, art. 7º, IX), ao qual você pode se opor a qualquer momento nas Configurações.</p>
 
 <h2>3. Antes da sua resposta, e depois de “Não, obrigado”</h2>
 <ul>
-<li>O jogo começa com todas as estatísticas desligadas. Até você responder, nada é enviado; os eventos da sessão esperam só na memória e são descartados se você não disser sim nessa sessão. Um relatório de falha registrado antes da sua resposta é apagado.</li>
+<li><strong>Fora da Europa</strong>, as estatísticas são ligadas na abertura assim que o Google informa ao jogo que nenhum formulário de consentimento é exigido onde você está. Se o Google não puder dizer, o jogo só faz isso quando a rede, o chip (SIM) e o fuso horário do seu celular indicam todos um país fora da Europa; caso contrário, ele pergunta, como na Europa.</li>
+<li><strong>Na Europa, no Reino Unido e na Suíça</strong>, o jogo começa com todas as estatísticas desligadas. Até você responder, nada é enviado; os eventos da sessão esperam só na memória e são descartados se você não disser sim nessa sessão. Um relatório de falha registrado antes da sua resposta é apagado.</li>
 <li>Depois de “Não, obrigado”, todas as estatísticas param na hora, e os relatórios de falhas pendentes no aparelho são apagados.</li>
 <li>Fechar o cartão sem responder não decide nada.</li>
+</ul>
+
+<h2>3-A. Contagens anônimas do início (França, antes da sua resposta)</h2>
+<p>Na França, antes da sua resposta, o jogo conta quantos jogadores o abrem e começam ou vencem cada uma das 20 primeiras fases: uma contagem anônima por dia e por etapa, sem identificador e sem guardar nada no seu celular. “Não, obrigado” a interrompe.</p>
+<ul>
+<li><strong>O que é enviado:</strong> o dia (UTC), a etapa (jogo aberto pela primeira vez, fase N começada, ou vencida pela primeira vez), a versão do jogo e o país “FR”. Nada mais.</li>
+<li><strong>Só um total:</strong> a solicitação vai para um banco de contagens nosso, hospedado no Google Cloud Firestore, que só soma 1 a um total comum a todos os jogadores do mesmo dia. Como em qualquer conexão, o seu endereço IP passa pelos servidores do Google durante o envio; não o registramos, e ele não é guardado com a contagem.</li>
+<li><strong>Só na França, só antes da sua resposta:</strong> o jogo lê na memória o fuso horário do seu celular, o país da rede móvel e o do chip, para saber se você está na França metropolitana; se algum deles indicar outro país ou não puder ser lido, nada é enviado. Depois de “Sim, claro”, as estatísticas da seção 2 assumem; depois de “Não, obrigado”, nada mais é contado.</li>
+<li>Essas contagens nunca são ligadas às estatísticas da seção 2 nem aos anúncios. Como não apontam para ninguém, nós as guardamos enquanto o jogo estiver publicado.</li>
 </ul>
 
 <h2>4. Mude de ideia quando quiser</h2>
@@ -585,11 +661,13 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <ul>
 <li><strong>Analytics:</strong> os dados detalhados dos eventos ficam 2 meses e depois são apagados; os relatórios agregados não contêm identificador.</li>
 <li><strong>Crashlytics:</strong> os relatórios de falhas ficam 90 dias.</li>
+<li><strong>Contagens anônimas</strong> (seção 3-A): totais por dia sem identificador, guardados enquanto o jogo estiver publicado.</li>
 <li><strong>Anúncios:</strong> o Google guarda os dados de publicidade segundo as próprias regras.</li>
 </ul>
 
 <h2>9. Quem trata os dados, e onde</h2>
 <p>Para as estatísticas, o Google age em nosso nome, como operador, segundo os termos do Firebase. Para os anúncios, o Google também usa os dados para fins próprios (seção 5). Os dados podem ser tratados em qualquer país onde o Google tenha instalações, com as garantias previstas em seus termos. Além do Google, e do Unity Ads para os anúncios (seção 5), não compartilhamos os dados com ninguém e nunca os vendemos.</p>
+<p><strong>Contagens anônimas:</strong> guardadas no nosso próprio banco do Google Cloud Firestore (seção 3-A), que o Google hospeda para nós.</p>
 <p>Saiba mais: <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Privacidade e segurança no Firebase</a> · <a href="https://policies.google.com/privacy?hl=pt-BR" rel="noopener noreferrer">Política de Privacidade do Google</a></p>
 
 <h2>10. Permissões</h2>
@@ -611,14 +689,15 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <!-- ============================================================== 日本語 -->
 <section id="ja" lang="ja">
 <h1>Paws to Bed — プライバシーポリシー</h1>
-<p class="date">発効日：2026年12月8日</p>
+<p class="date">発効日：2026年12月9日</p>
 <p><strong>Paws to Bed</strong>（Android パッケージ <code>com.goodapps.pawstobed</code>）は、GoodApps Studio（以下「当方」）が配信するパズルゲームです。このページでは、ゲームが端末に保存するもの、送信することがあるもの、そしてあなたが選べることを、わかりやすく説明します。</p>
 <div class="short">
 <h2>要点</h2>
 <ul>
 <li><strong>アカウント作成は不要</strong>です。進行状況は<strong>あなたの端末の中</strong>に残ります。</li>
 <li><strong>Google Play ゲーム</strong>のプロフィールをお持ちなら、ゲームで獲得した実績がそこにも表示されます（第7項）。</li>
-<li>プレイ統計とクラッシュレポートが Google Firebase に送られるのは、<strong>「はい、いいですよ」を選んだときだけ</strong>です。</li>
+<li>欧州経済領域、英国、スイスでは、プレイ統計とクラッシュレポートが Google Firebase に送られるのは、<strong>「はい、いいですよ」を選んだときだけ</strong>です。それ以外の地域では最初からオンになっており、<strong>設定の「統計を共有」</strong>でいつでもオフにできます。</li>
+<li>フランスでは、回答する前に、識別子のない<strong>匿名カウント</strong>も送られます（第3-2項）。</li>
 <li>レベル10以降、レベルとレベルの間に広告が表示されることがあります。失敗したレベルの後には表示しません。広告は Google AdMob が配信し、AdMob 自身が一部のデータを収集します（第5項）。欧州、英国、スイスでは、Google がまずあなたの同意を求めます。</li>
 <li>任意の購入「広告なし」で、これらの広告はずっと表示されなくなります。支払いは Google Play が処理し、当方が支払い情報を見ることはありません。</li>
 <li>名前、メールアドレス、連絡先は一切収集しません。データを販売することもありません。</li>
@@ -628,7 +707,7 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <h2>1. 端末に残るもの</h2>
 <p>ゲームは進行状況をアプリ専用の保存領域に保存します：到達したレベル、コイン、お助けアイテム、ライフ、ねこのおうち、今日のクエスト、サウンドと音楽の設定、そして統計の質問へのあなたの回答とその日付（選択の記録）です。当方にはゲームサーバーがなく、このファイルを受け取ることはありません。スマートフォンのシステムバックアップがオンの場合、あなた自身の Google アカウントにコピーが保存されることがありますが、当方はアクセスできません。ゲームをアンインストールするか、データを消去すると、すべて削除されます。Google Play ゲームをお使いの場合、進行状況はあなたの Google Play ゲーム アカウントにも保存され、新しいスマートフォンでも続きから遊べます。私たちはこのデータにアクセスできません。Google Play ゲームの設定から削除できます。今日のチャレンジをクリアした画面で送るボタンをタップすると、ゲームはその山の画像（形、日付、残りのハート）を端末内の専用の保存場所に作り、Android の共有メニューを開きます。送るアプリと相手はあなたが選びます。画像と一文、ゲームのストアページへのリンクは、あなたが送った先にだけ届き、私たちには届きません。メニューを閉じれば何も送られません。レベル41からは、クリア画面で眠る子ねこの絵の角にある送信ボタンも同じです。ゲームがその絵から画像か短い動画（山の最後、レベル、子ねこの数、あなたの猫の名前）を作り、共有メニューを開きます。あなたがタップしない限り何も送られません。</p>
 
-<h2>2. 「はい」を選んだ場合の統計</h2>
+<h2>2. 統計（Google Firebase）</h2>
 <p>同意すると、ゲームは <strong>Google Analytics for Firebase</strong> と <strong>Firebase Crashlytics</strong> を使います：</p>
 <ul>
 <li><strong>ゲーム内のイベント：</strong>レベルの開始・クリア・失敗（レベル番号、挑戦回数、所要時間、使ったお助け、残りのハート）、お助けの使用、コインの消費、購入（どの商品をどのレベルで。価格やレシートは送りません）。</li>
@@ -639,15 +718,25 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <li><strong>ランダムな識別子：</strong>インストール時に作られるもの（アプリインスタンス ID、Crashlytics と Firebase のインストール ID）。ゲームを再インストールするかデータを消去すると変わります。</li>
 <li><strong>おおよその位置：</strong>IP アドレスから Google が推定する国と地域。EU、英国、スイスのユーザーについては、Google アナリティクスは IP アドレスを記録・保存しません。</li>
 <li><strong>クラッシュレポート：</strong>クラッシュの技術的な記録、その時点の端末とアプリの状態、プレイ中のレベルと画面。</li>
-<li><strong>ゲームの設定：</strong>ゲームは <strong>Firebase Remote Config</strong> に、私たちが離れたところから調整する数値（レベルの間に広告が出る頻度、獲得するコインとヘルプ）を問い合わせます。上記の Firebase インストール ID を送り、これらの数値を受け取ります。比較のため、2 つのグループのプレイヤーに少し違う数値を渡すことがあります。同意がない場合、ゲームは内蔵の数値を使います。</li>
+<li><strong>ゲームの設定：</strong>ゲームは <strong>Firebase Remote Config</strong> に、私たちが離れたところから調整する数値（レベルの間に広告が出る頻度、獲得するコインとヘルプ）を問い合わせます。上記の Firebase インストール ID を送り、これらの数値を受け取ります。比較のため、2 つのグループのプレイヤーに少し違う数値を渡すことがあります。統計がオフの場合、ゲームは内蔵の数値を使います。</li>
 </ul>
-<p><strong>目的：</strong>クラッシュを直し、レベルの難しさを調整し、プレイヤーが楽しんでいる部分を知るためです。Firebase は広告 ID を収集せず、これらの統計を広告に使うことはありません。<strong>法的根拠：</strong>あなたの同意（GDPR 第6条1項(a)）。</p>
+<p><strong>目的：</strong>クラッシュを直し、レベルの難しさを調整し、プレイヤーが楽しんでいる部分を知るためです。Firebase は広告 ID を収集せず、これらの統計を広告に使うことはありません。<strong>法的根拠：</strong>欧州、英国、スイスではあなたの同意（GDPR 第6条1項(a)）。それ以外の地域では、クラッシュを直しゲームを良くするという当方の正当な利益であり、設定からいつでも拒否できます。</p>
 
 <h2>3. 回答する前、そして「いいえ」を選んだ後</h2>
 <ul>
-<li>ゲームはすべての統計をオフにした状態で始まります。回答するまで何も送信されません。そのセッションのイベントはメモリ上でのみ待機し、そのセッション中に「はい」を選ばなければ破棄されます。回答前に記録されたクラッシュレポートは削除されます。</li>
+<li><strong>欧州以外</strong>では、あなたのいる場所で同意フォームが不要だと Google がゲームに伝えた時点で、起動時に統計がオンになります。Google が判断できない場合は、端末のモバイルネットワーク、SIM カード、タイムゾーンがすべて欧州以外を示すときだけオンにし、そうでなければ欧州と同じように質問します。</li>
+<li><strong>欧州、英国、スイスでは</strong>、ゲームはすべての統計をオフにした状態で始まります。回答するまで何も送信されません。そのセッションのイベントはメモリ上でのみ待機し、そのセッション中に「はい」を選ばなければ破棄されます。回答前に記録されたクラッシュレポートは削除されます。</li>
 <li>「いいえ」を選ぶと、すべての統計がすぐに止まり、端末に残っているクラッシュレポートも削除されます。</li>
 <li>回答せずにカードを閉じても、何も決まりません。</li>
+</ul>
+
+<h2>3-2. 最初の匿名カウント（フランス、回答する前）</h2>
+<p>フランスでは、回答する前に、ゲームを開いたプレイヤーの数と、最初の20レベルのそれぞれを始めた、またはクリアしたプレイヤーの数を数えます。日ごと・段階ごとの匿名カウントで、識別子はなく、端末には何も保存しません。「いいえ」を選ぶと止まります。</p>
+<ul>
+<li><strong>送られる内容：</strong>日付（UTC）、段階（初めてゲームを開いた、レベルNを始めた、または初めてクリアした）、ゲームのバージョン、国「FR」。それ以外は送りません。</li>
+<li><strong>合計だけ：</strong>リクエストは、Google Cloud Firestore 上にある当方のカウント用データベースに届き、同じ日のすべてのプレイヤーに共通の合計に1を加えるだけです。どの通信とも同じく、送信中にあなたのIPアドレスはGoogleのサーバーを通りますが、当方は記録せず、カウントと一緒に保存されることもありません。</li>
+<li><strong>フランスだけ、回答する前だけ：</strong>フランス本土にいるかどうかを知るため、ゲームは端末のタイムゾーン、モバイルネットワークの国、SIM カードの国をメモリ上で読み取ります。どれかが別の国を示すか読み取れない場合は、何も送りません。「はい、いいですよ」を選ぶと第2項の統計に引き継がれ、「いいえ」を選ぶとそれ以上は数えません。</li>
+<li>このカウントが第2項の統計や広告と結びつけられることはありません。誰も特定しないため、ゲームを公開している間は保存します。</li>
 </ul>
 
 <h2>4. いつでも変更できます</h2>
@@ -670,11 +759,13 @@ footer{color:var(--mute);font-size:.85rem;padding-top:2rem;padding-bottom:2.5rem
 <ul>
 <li><strong>Analytics：</strong>詳細なイベントデータは2か月保存され、その後削除されます。集計レポートには識別子が含まれません。</li>
 <li><strong>Crashlytics：</strong>クラッシュレポートは90日間保存されます。</li>
+<li><strong>匿名カウント（第3-2項）：</strong>識別子のない日ごとの合計で、ゲームを公開している間は保存します。</li>
 <li><strong>広告：</strong>広告データは Google 独自のポリシーに従って保存されます。</li>
 </ul>
 
 <h2>9. データを処理する者と場所</h2>
 <p>統計については、Google が Firebase の規約に基づき、当方に代わって処理者として処理します。広告については、Google は自らの目的のためにもデータを利用します（第5項）。データは、Google の規約に定める保護措置のもと、Google が施設を持つどの国でも処理される可能性があります。Google と、広告については Unity Ads（第5項）を除き、当方がデータを誰かと共有したり、販売したりすることはありません。</p>
+<p><strong>匿名カウント：</strong>当方の Google Cloud Firestore データベース（第3-2項）に保存され、Google が当方のためにホストしています。</p>
 <p>詳しくは：<a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Firebase のプライバシーとセキュリティ</a> · <a href="https://policies.google.com/privacy?hl=ja" rel="noopener noreferrer">Google プライバシー ポリシー</a></p>
 
 <h2>10. 権限</h2>
